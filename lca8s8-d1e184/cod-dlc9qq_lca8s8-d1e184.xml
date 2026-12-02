@@ -93,7 +93,7 @@
           gratiam dei: et omnibus missum fuis<lb ed="#P" break="no" n="24"/>se
           et mittendum euangelij nuncium: alijs qui<lb ed="#P" break="no" n="25"/>dem
           serius, alijs citius quoniam firmissime (inquit) 
-          <lb ed="#P" n="26"/><quote xml:id="lca8s8-d1e184-Qd1e228">est profitendum deum velle <quote source="http://scta.info/resource/Itim2_4@2-11">omnes homines 
+          <lb ed="#P" n="26"/><quote xml:id="lca8s8-d1e184-Qd1e228">est profitendum deum velle <quote xml:id="lca8s8-d1e184-Qd1e236" source="http://scta.info/resource/Itim2_4@2-11">omnes homines 
           <lb ed="#P" n="27"/>saluos fieri et ad cognitionem veritatis veni<lb ed="#P" break="no" n="28"/>re</quote>.</quote> 
           Haec ille.
         </p>
@@ -193,11 +193,11 @@
           Et <ref xml:id="lca8s8-d1e184-Rd1e455">Hieroni<lb ed="#P" break="no" n="10"/>mus
             in Epistola ad <del rend="strikethrough">Je??n</del> Augusti: quae est 
             <lb ed="#P" n="11"/>170</ref>. Loquens de hac petri visione inquit: <quote xml:id="lca8s8-d1e184-Qd1e465">vox 
-              <lb ed="#P" n="12"/>facta est ad petrum: <quote source="http://scta.info/resource/act10_13@7-12">surge, petre, occide et man<lb ed="#P" break="no" n="13"/>duca</quote>
+              <lb ed="#P" n="12"/>facta est ad petrum: <quote xml:id="lca8s8-d1e184-Qd1e481" source="http://scta.info/resource/act10_13@7-12">surge, petre, occide et man<lb ed="#P" break="no" n="13"/>duca</quote>
               et caetera. quo dicto ostenditur nullum ho<lb ed="#P" break="no" n="14"/>minem
               secundum naturam esse pollutum: sed 
               <lb ed="#P" n="15"/>equaliter omnes ad christi Euangelium pro<lb ed="#P" break="no" n="16"/>uocari.
-              Quia vox ad Petrum: <quote source="http://scta.info/resource/act11_9@7-13">quae deus mun<lb ed="#P" break="no" n="17"/>dauit,
+              Quia vox ad Petrum: <quote xml:id="lca8s8-d1e184-Qd1e493" source="http://scta.info/resource/act11_9@7-13">quae deus mun<lb ed="#P" break="no" n="17"/>dauit,
               tu ne commune, id est, immundum, dixeris</quote></quote>. 
           <lb ed="#P" n="18"/>Haec Hieronimus.
         </p>

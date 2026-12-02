@@ -185,7 +185,7 @@
           </cit> 
           docuit Iudaeos debere soluere 
           tributa Tiberio Caesari principi pagano
-          <quote source="http://scta.info/resource/mt22_21@7-12">Reddite inquit quae sunt Caesaris Caesari</quote>: 
+          <quote xml:id="lca8s8-d1e750-Qd1e255" source="http://scta.info/resource/mt22_21@7-12">Reddite inquit quae sunt Caesaris Caesari</quote>: 
           cui responsioni Paulus apostolus congruens 
           docet principatibus et potestatibus 
           credentes debere esse subiectos etc Hoc 
@@ -487,7 +487,7 @@
               II, c. 4.
             </bibl>
           </cit>
-          illa, scilicet, <quote source="http://scta.info/resource/gal4_31@9-13">qua libertate 
+          illa, scilicet, <quote xml:id="lca8s8-d1e750-Qd1e541" source="http://scta.info/resource/gal4_31@9-13">qua libertate 
           Christus 
           <app>
             <lem type="conjecture-corrected">

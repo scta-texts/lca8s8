@@ -129,7 +129,7 @@
           <lb ed="#P" n="14"/>¶ Tertio respondeo quod quantumuis homo
           <lb ed="#P" n="15"/>innocens et inculpatissimus sit apud ho<lb ed="#P" break="no" n="16"/>mines:
           apud Deum reus est ratione pec<lb ed="#P" break="no" n="17"/>cati
-          originis juxta illud <ref xml:id="lca8s8-d1e421-Rd1e277">Exodi. 34</ref>. <quote source="http://scta.info/resource/ex34_7@13-19">Nul<lb ed="#P" break="no" n="18"/>lus
+          originis juxta illud <ref xml:id="lca8s8-d1e421-Rd1e277">Exodi. 34</ref>. <quote xml:id="lca8s8-d1e421-Qd1e285" source="http://scta.info/resource/ex34_7@13-19">Nul<lb ed="#P" break="no" n="18"/>lus
           apud te per se innocens est</quote>, id est, nullus
           <lb ed="#P" n="19"/>est, qui non sit obligatus per proprium: vel
           <lb ed="#P" n="20"/>alienum peccatum tibi. Ideo Deus juste
@@ -242,7 +242,7 @@
           <lb ed="#P" n="9"/><quote xml:id="lca8s8-d1e421-Qd1e586" source="http://scta.info/resource/ex23_7@6-7 http://scta.info/resource/deut24_16@1-5">non occides et illa non occidentur patres
           <lb ed="#P" n="10"/>pro filijs<!--See above 28b, n. 21 (Ex 23:7); 24 (Dt 24:16)--></quote> et caetera. Sic <ref xml:id="lca8s8-d1e421-Rd1e592"><name xml:id="lca8s8-d1e421-Nd1e593">Augustinus</name> .q. 8. su<lb ed="#P" break="no" n="11"/>per
           josue</ref> inquit <quote xml:id="lca8s8-d1e421-Qd1e598">homini preceptum cur<lb ed="#P" break="no" n="12"/>rere
-          <quote source="http://scta.info/resource/deut24_16@6-9">non occidetur filius pro patre</quote> Deut.
+          <quote xml:id="lca8s8-d1e421-Qd1e619" source="http://scta.info/resource/deut24_16@6-9">non occidetur filius pro patre</quote> Deut.
           <lb ed="#P" n="13"/>24. Sed longe secretio re justitia judi<lb ed="#P" break="no" n="14"/>cat
           Deus qui potens est etiam post mor<lb ed="#P" break="no" n="15"/>tem
           (quod homo non potest) liberare vel

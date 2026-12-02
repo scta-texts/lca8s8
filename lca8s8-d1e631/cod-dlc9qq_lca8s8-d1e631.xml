@@ -64,7 +64,7 @@
           <lb ed="#P" n="18"/>purum <pc type="virgula">/</pc> tam immaculatum <pc type="virgula">/</pc> tam simpli<lb ed="#P" break="no" n="19"/>cem: 
           vt nihil in eum gentes quod redargue<lb ed="#P" break="no" n="20"/>rit 
           inuenirent: sed quod admirentur et 
-          <lb ed="#P" n="21"/>dicerent. <quote source="http://scta.info/resource/ps32_12@1-13">Beata gens cuius est dominus 
+          <lb ed="#P" n="21"/>dicerent. <quote xml:id="lca8s8-d1e631-Qd1e145" source="http://scta.info/resource/ps32_12@1-13">Beata gens cuius est dominus 
           <lb ed="#P" n="22"/>Deus eius populus quem elegit in heredi<lb ed="#P" break="no" n="23"/>tatem 
           sibi</quote>: Tales conuenit esse Dei culto<lb ed="#P" break="no" n="24"/>res 
           et seruos mansuetos <pc type="virgula">/</pc> graues prudentes 
@@ -77,7 +77,7 @@
           <lb ed="#P" n="31"/>eum <unclear>quum</unclear> viderit non dei esse filium credat 
           <pb ed="#P" n="198-r"/>
           <lb ed="#P" n="1"/>vt vere in eo propheticum illud impleatur. 
-          <lb ed="#P" n="2"/><quote source="http://scta.info/resource/cant5_16@1-6">Fauces eius plenae dulcedinis et totus desi<lb ed="#P" break="no" n="3"/>derabilis</quote>. 
+          <lb ed="#P" n="2"/><quote xml:id="lca8s8-d1e631-Qd1e180" source="http://scta.info/resource/cant5_16@1-6">Fauces eius plenae dulcedinis et totus desi<lb ed="#P" break="no" n="3"/>derabilis</quote>. 
           Nam si se talem exhibeat <del rend="strikethrough">Deo 
           <lb ed="#P" n="4"/>seruus</del> christianus: si se talem exhibeat 
           <lb ed="#P" n="5"/>Dei seruus, vel his qui demoniis idolisque 
@@ -87,13 +87,13 @@
           <lb ed="#P" n="9"/>nequam conuersatio est, cuius tam mali 
           <lb ed="#P" n="10"/>actus, tam turpia opera <pc type="virgula">/</pc> cuius vita tam 
           <lb ed="#P" n="11"/>impia <pc type="virgula">/</pc> tam scelesta <pc type="virgula">/</pc> tam luxuriosa <pc type="virgula">/</pc> tam 
-          <lb ed="#P" n="12"/>sordida et erit illius prophetiae reus: <quote source="http://scta.info/resource/rom2_24@1-8">nomen 
+          <lb ed="#P" n="12"/>sordida et erit illius prophetiae reus: <quote xml:id="lca8s8-d1e631-Qd1e220" source="http://scta.info/resource/rom2_24@1-8">nomen 
           <lb ed="#P" n="13"/>enim Dei per vos blasphematur inter gentes</quote>: 
           <lb ed="#P" n="14"/>Sed vae illis per quos fuerit blasphematum. Deus 
           <lb ed="#P" n="15"/>etiam a nobis nihil magis desiderat et re<lb ed="#P" break="no" n="16"/>quirit 
           quam vt per actus nostros, nomen suum 
           <lb ed="#P" n="17"/>magnificetur ab omnibus sicut scriptum 
-          <lb ed="#P" n="18"/>est. <quote source="http://scta.info/resource/ps49_23@1-4">Sacrificium laudis honorificabit me</quote>. 
+          <lb ed="#P" n="18"/>est. <quote xml:id="lca8s8-d1e631-Qd1e236" source="http://scta.info/resource/ps49_23@1-4">Sacrificium laudis honorificabit me</quote>. 
           <lb ed="#P" n="19"/>Hoc est sacrificium quod Deus super omnes 
           <lb ed="#P" n="20"/>hostias quaerit et diligit: ut per Iustititae nostrae
           <lb ed="#P" n="21"/>opera, nomen suum vbique laudetur, et Deus 
@@ -149,9 +149,9 @@
           <pb ed="#P" n="199-r"/>
           <lb ed="#P" n="1"/>christi nomen blasphematur: christiani 
           <lb ed="#P" n="2"/>omnes fugere tenentur, cum iuxta Paulum
-          <lb ed="#P" n="3"/><ref xml:id="lca8s8-d1e631-Rd1e352">I ad ad Corinthios 10</ref> <quote source="http://scta.info/resource/Icor10_31@1-14">Siue manducatis vel bi<lb ed="#P" break="no" n="4"/>bitis 
+          <lb ed="#P" n="3"/><ref xml:id="lca8s8-d1e631-Rd1e352">I ad ad Corinthios 10</ref> <quote xml:id="lca8s8-d1e631-Qd1e373" source="http://scta.info/resource/Icor10_31@1-14">Siue manducatis vel bi<lb ed="#P" break="no" n="4"/>bitis 
           vel aliud quid facitis: omnia in glo<lb ed="#P" break="no" n="5"/>riam
-          dei facite</quote>. <quote source="http://scta.info/resource/Icor10_32@1-9 http://scta.info/resource/Icor10_33@1-19 http://scta.info/resource/Icor11_1@1-7">Sine offensione estote 
+          dei facite</quote>. <quote xml:id="lca8s8-d1e631-Qd1e381" source="http://scta.info/resource/Icor10_32@1-9 http://scta.info/resource/Icor10_33@1-19 http://scta.info/resource/Icor11_1@1-7">Sine offensione estote 
           <lb ed="#P" n="6"/>iudaeis et gentibus et ecclesiae Dei: sicut et ego 
           <lb ed="#P" n="7"/>per omnia omnibus placeo: non quaerens quod 
           <lb ed="#P" n="8"/>mihi vtile est: sed tu multis ut salui fiant 
@@ -159,8 +159,8 @@
           <lb ed="#P" n="10"/>in capitulo 11o in principio. Haec sanctissima di<lb ed="#P" break="no" n="11"/>ui 
           Pauli doctrina omni tempore et omni 
           <lb ed="#P" n="12"/>seculo obseruanda est ut apparet ex illis ver<lb ed="#P" break="no" n="13"/>bis 
-          <quote source="http://scta.info/resource/Icor11_1@1-7">imitatores mei <sic>stote</sic> sicut et ego christi</quote>. 
-          <lb ed="#P" n="14"/>Et ex: 2o ad Thessalonicenses 3. <quote source="http://scta.info/resource/IIth3_7@1-13 http://scta.info/resource/IIth3_8@1-19 http://scta.info/resource/IIth3_9@1-15">Ipsi enim sci<lb ed="#P" break="no" n="15"/>tis 
+          <quote xml:id="lca8s8-d1e631-Qd1e402" source="http://scta.info/resource/Icor11_1@1-7">imitatores mei <sic>stote</sic> sicut et ego christi</quote>. 
+          <lb ed="#P" n="14"/>Et ex: 2o ad Thessalonicenses 3. <quote xml:id="lca8s8-d1e631-Qd1e410" source="http://scta.info/resource/IIth3_7@1-13 http://scta.info/resource/IIth3_8@1-19 http://scta.info/resource/IIth3_9@1-15">Ipsi enim sci<lb ed="#P" break="no" n="15"/>tis 
           quemadmodum oporteat immittari nos: 
           <lb ed="#P" n="16"/>quoniam non inquieti fuimus inter vos: neque 
           <lb ed="#P" n="17"/>panem gratis manducauimus ab aliquo: 
@@ -188,27 +188,27 @@
           <lb ed="#P" n="4"/>Siquidem ecclesia licet amplissimis viribus 
           <lb ed="#P" n="5"/>nunc valeat: nihilominus tamen modest<lb ed="#P" break="no" n="6"/>iam 
           et mansuetudinem erga omnes prestare 
-          <lb ed="#P" n="7"/>tenetur: Iuxta illud Ioannis 13: <quote source="http://scta.info/resource/io13_15@1-13">Exemplum 
+          <lb ed="#P" n="7"/>tenetur: Iuxta illud Ioannis 13: <quote xml:id="lca8s8-d1e631-Qd1e472" source="http://scta.info/resource/io13_15@1-13">Exemplum 
           <lb ed="#P" n="8"/>enim dedi vobis ut quemadmodum ego foe<lb ed="#P" break="no" n="9"/>ci: 
           ita et vos faciatis</quote>? Et illud Matthei 11o: 
-          <lb ed="#P" n="10"/><quote source="http://scta.info/resource/mt11_29@7-15">discite a me quia mitis sum et humilis 
-          <lb ed="#P" n="11"/>corde</quote>. Et Ioanis 15: <quote source="http://scta.info/resource/io15_12@1-10">Hoc est preceptum me<lb ed="#P" break="no" n="12"/>um,
+          <lb ed="#P" n="10"/><quote xml:id="lca8s8-d1e631-Qd1e481" source="http://scta.info/resource/mt11_29@7-15">discite a me quia mitis sum et humilis 
+          <lb ed="#P" n="11"/>corde</quote>. Et Ioanis 15: <quote xml:id="lca8s8-d1e631-Qd1e486" source="http://scta.info/resource/io15_12@1-10">Hoc est preceptum me<lb ed="#P" break="no" n="12"/>um,
           ut diligatis inuicem: sicut et ego di<lb ed="#P" break="no" n="13"/>lexi 
           vos</quote> etc. Deinde Paulus ad Romanos
-          <lb ed="#P" n="14"/>13 <quote source="http://scta.info/resource/rom13_10@1-5">dilectio malum non operatur</quote>. Et ad Ga<lb ed="#P" break="no" n="15"/>latas 
-          6 <quote source="http://scta.info/resource/gal6_10@2-13">dum tempus habemus operemur 
+          <lb ed="#P" n="14"/>13 <quote xml:id="lca8s8-d1e631-Qd1e495" source="http://scta.info/resource/rom13_10@1-5">dilectio malum non operatur</quote>. Et ad Ga<lb ed="#P" break="no" n="15"/>latas 
+          6 <quote xml:id="lca8s8-d1e631-Qd1e500" source="http://scta.info/resource/gal6_10@2-13">dum tempus habemus operemur 
           <lb ed="#P" n="16"/>bonum ad omnes maxime ad domesticos 
           <lb ed="#P" n="17"/>fidei</quote> id est fideles. Pagani ergo mitissime 
           <lb ed="#P" n="18"/>et omni charitate tractandi sunt neque in 
           <lb ed="#P" n="19"/>actionibus nostris mali quicquam videri 
-          <lb ed="#P" n="20"/>debet Iuxta <ref>illud ad philipenses 2o</ref>: <quote source="http://scta.info/resource/phil2_15@9-14">sitis 
+          <lb ed="#P" n="20"/>debet Iuxta <ref xml:id="lca8s8-d1e631-Rd1e514">illud ad philipenses 2o</ref>: <quote xml:id="lca8s8-d1e631-Qd1e516" source="http://scta.info/resource/phil2_15@9-14">sitis 
           <lb ed="#P" n="21"/>sine <del rend="strikethrough">in modis</del> reprehensione in medio na<lb ed="#P" break="no" n="22"/>tionis 
           prauae</quote> atque etc. Et 4o eiusdem epistolae 
-          <lb ed="#P" n="23"/><quote source="http://scta.info/resource/phil4_5@1-6">modestia vestra nota sit omnibus hominibus</quote> 
-          <lb ed="#P" n="24"/>et <ref>ad Titum 2o</ref> <quote source="http://scta.info/resource/tit2_7@1-11">in omnibus prebe teipsum 
+          <lb ed="#P" n="23"/><quote xml:id="lca8s8-d1e631-Qd1e528" source="http://scta.info/resource/phil4_5@1-6">modestia vestra nota sit omnibus hominibus</quote> 
+          <lb ed="#P" n="24"/>et <ref xml:id="lca8s8-d1e631-Rd1e533">ad Titum 2o</ref> <quote xml:id="lca8s8-d1e631-Qd1e535" source="http://scta.info/resource/tit2_7@1-11">in omnibus prebe teipsum 
           <lb ed="#P" n="25"/>exemplum bonorum operum in doctrina et 
           <lb ed="#P" n="26"/>integritate</quote>. Et Petrus pontifex omnium 
-          <lb ed="#P" n="27"/><ref>I Petri 2o</ref>. <quote source="http://scta.info/resource/Ipetr2_12@1-25">conuersationem vestram inter 
+          <lb ed="#P" n="27"/><ref xml:id="lca8s8-d1e631-Rd1e543">I Petri 2o</ref>. <quote xml:id="lca8s8-d1e631-Qd1e546" source="http://scta.info/resource/Ipetr2_12@1-25">conuersationem vestram inter 
           <lb ed="#P" n="28"/>gentes habentes bonam ut in eo quod de<lb ed="#P" break="no" n="29"/>tractant 
           de vobis tanquam de malefactori<lb ed="#P" break="no" n="30"/>bus: 
           ex bonis operibus vos considerantes 
@@ -241,7 +241,7 @@
           <lb ed="#P" n="19"/>telis <pc type="virgula">/</pc> quibus bombardis illos instruxit? 
           <lb ed="#P" n="20"/>Audiamus <add place="above-line">Christum</add> Lucae capitulo 9 et 10 atque item
           <lb ed="#P" n="21"/>Matthei capitulo 10 precipientem eis et dicentem 
-          <lb ed="#P" n="22"/><quote source="http://scta.info/resource/mt10_7@1-8 http://scta.info/resource/mt10_8@1-12">Euntes predicate dicentes: <seg type="correction">appropinqua<lb ed="#P" n="23"/><subst><del>bit</del><add place="above-line">uit</add></subst></seg>
+          <lb ed="#P" n="22"/><quote xml:id="lca8s8-d1e631-Qd1e646" source="http://scta.info/resource/mt10_7@1-8 http://scta.info/resource/mt10_8@1-12">Euntes predicate dicentes: <seg type="correction">appropinqua<lb ed="#P" n="23"/><subst><del>bit</del><add place="above-line">uit</add></subst></seg>
           regnum coelorum: infirmos curate: mor<lb ed="#P" break="no" n="24"/>tuos 
           suscitate: leprosos mundate: demo<lb ed="#P" break="no" n="25"/>nes
           eiicite. gratis accepistis gratis date</quote>. 
@@ -261,7 +261,7 @@
           purum cadaueribus corrumpentes 
           <lb ed="#P" n="8"/>inficiunt? Eiiciunt demonia an potius 
           <lb ed="#P" n="9"/>animas ipsi dedunt? An hac via im<lb ed="#P" break="no" n="10"/>plemus 
-          preceptum Christi: <quote source="http://scta.info/resource/mt10_8@9-12">gratis acce<lb ed="#P" break="no" n="11"/>pisti 
+          preceptum Christi: <quote xml:id="lca8s8-d1e631-Qd1e706" source="http://scta.info/resource/mt10_8@9-12">gratis acce<lb ed="#P" break="no" n="11"/>pisti 
           gratis date</quote>? Euastare prouintias 
           <lb ed="#P" n="12"/>et ad internitionem deletis vel fugatis in 
           <lb ed="#P" n="13"/>colis est gratis fidem communicare? O caecas 
@@ -269,7 +269,7 @@
           <lb ed="#P" n="15"/>deplorandam! Christus cum suos misit 
           <lb ed="#P" n="16"/>ad predicandum euangelium: mansue<lb ed="#P" break="no" n="17"/>tudinem illis
           commndauit. Ecce (inquit) 
-          <lb ed="#P" n="18"/><quote source="http://scta.info/resource/mt10_16@1-9">ego mitto vos sicut oues inter lupos vel in 
+          <lb ed="#P" n="18"/><quote xml:id="lca8s8-d1e631-Qd1e726" source="http://scta.info/resource/mt10_16@1-9">ego mitto vos sicut oues inter lupos vel in 
           <lb ed="#P" n="19"/>medio luporum</quote> quae verba explicans Chri<lb ed="#P" break="no" n="20"/>sostomus 
           homilia 34 in opere perfecto su<lb ed="#P" break="no" n="21"/>per 
           caput 10m Matthei inquit: omnem 

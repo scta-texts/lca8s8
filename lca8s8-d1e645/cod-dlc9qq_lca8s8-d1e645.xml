@@ -57,7 +57,7 @@
         <p xml:id="lca8s8-d1e645-d1e102">
           <lb ed="#P" n="24"/>Videndum est modo quid amplius chris<lb ed="#P" break="no" n="25"/>tus 
           mittens suos ad predicandum precepit.
-          <lb ed="#P" n="26"/>Lucas enim dicit: <quote source="http://scta.info/resource/lc9_3@5-16">nihil tuleritis in via: neque 
+          <lb ed="#P" n="26"/>Lucas enim dicit: <quote xml:id="lca8s8-d1e645-Qd1e110" source="http://scta.info/resource/lc9_3@5-16">nihil tuleritis in via: neque 
           <lb ed="#P" n="27"/>virgam <pc type="virgula">/</pc> neque peram <pc type="virgula">/</pc> neque pecuniam</quote> etc
           <lb ed="#P" n="28"/>Vbi <ref xml:id="lca8s8-d1e645-Rd1e121">Ambrosius super c. 9um</ref> inquit: Qua<lb ed="#P" break="no" n="29"/>lis 
           debeat esse qui euangelizat regnum dei: 
@@ -68,7 +68,7 @@
           <lb ed="#P" n="2"/>requirens fideque tutus putet quominus 
           <lb ed="#P" n="3"/>ea re quirat: magis posse suppetere. haec 
           <lb ed="#P" n="4"/>ille. Et super c. 10 dicit idem Ambro<lb ed="#P" break="no" n="5"/>sius 
-          ideoque bonus pastor discipulos <quote source="http://scta.info/resource/lc10_3@6-9">si<lb ed="#P" break="no" n="6"/>cut 
+          ideoque bonus pastor discipulos <quote xml:id="lca8s8-d1e645-Qd1e153" source="http://scta.info/resource/lc10_3@6-9">si<lb ed="#P" break="no" n="6"/>cut 
           agnos inter lupos</quote> mittit quia non 
           <lb ed="#P" n="7"/>in predam: sed ad gratiam diriguntur 
           <lb ed="#P" n="8"/>Ergo christus non vult praecedere satel<lb ed="#P" break="no" n="9"/>lites
@@ -77,7 +77,7 @@
         </p>
         <p xml:id="lca8s8-d1e645-d1e161">
           <lb ed="#P" n="11"/>Et idem <name xml:id="lca8s8-d1e645-Nd1e165">Ambrosius</name> exponens ilia ver<lb ed="#P" break="no" n="12"/>ba 
-          <quote source="http://scta.info/resource/mt10_9@1-3">nolite possidere aurum</quote> dicit: si pro<lb ed="#P" break="no" n="13"/>hibemur
+          <quote xml:id="lca8s8-d1e645-Qd1e176" source="http://scta.info/resource/mt10_9@1-3">nolite possidere aurum</quote> dicit: si pro<lb ed="#P" break="no" n="13"/>hibemur
           aurum possidere: quid eripere 
           <lb ed="#P" n="14"/>quid auferre conamur? Si quid habes 
           <lb ed="#P" n="15"/>donare preceperis quomodo congeris quod 
@@ -90,7 +90,7 @@
           <lb ed="#P" n="22"/>Quod si aurum oblatum predicatores ac<lb ed="#P" break="no" n="23"/>cipere 
           prohibentur: quanto minus alie<lb ed="#P" break="no" n="24"/>nas 
           facultates eripere vel deripere pote<lb ed="#P" break="no" n="25"/>runt? 
-          Pergit Ambrosius ibi: <quote source="http://scta.info/resource/rom2_21@9-13 http://scta.info/resource/rom2_22@1-10 http://scta.info/resource/rom2_23@1-9 http://scta.info/resource/rom2_24@1-8">qui predi<lb ed="#P" break="no" n="26"/>cas 
+          Pergit Ambrosius ibi: <quote xml:id="lca8s8-d1e645-Qd1e208" source="http://scta.info/resource/rom2_21@9-13 http://scta.info/resource/rom2_22@1-10 http://scta.info/resource/rom2_23@1-9 http://scta.info/resource/rom2_24@1-8">qui predi<lb ed="#P" break="no" n="26"/>cas 
           non farandum fararis? Qui dicis 
           <lb ed="#P" n="27"/>non moechandum moecharis? Qui execra<lb ed="#P" break="no" n="28"/>ris
           idola: sacrilegium facis? Qui in lege 
@@ -102,7 +102,7 @@
           <lb ed="#P" n="1"/>ut ostenderet non in vacuum domini 
           <lb ed="#P" n="2"/>diffusa mandata cum posceretur a pau<lb ed="#P" break="no" n="3"/>pere 
           ut ei aliquid pecuniae largiretur ait: 
-          <lb ed="#P" n="4"/><quote source="http://scta.info/resource/act3_6@4-9">argentum et aurum non est mihi</quote> etc haec 
+          <lb ed="#P" n="4"/><quote xml:id="lca8s8-d1e645-Qd1e236" source="http://scta.info/resource/act3_6@4-9">argentum et aurum non est mihi</quote> etc haec 
           <lb ed="#P" n="5"/>omnia Ambrosius.
         </p>
         <p xml:id="lca8s8-d1e645-d1e226">
@@ -141,15 +141,15 @@
           infament et odiosum reddant. 
           <lb ed="#P" n="5"/>In illosque verissime competat illud Pau<lb ed="#P" break="no" n="6"/>li 
           (quod paulo ante Ambrosius plora<lb ed="#P" break="no" n="7"/>uit) 
-          per vos nomen dei blasphematur 
-          <lb ed="#P" n="8"/>inter gentes?
+          <quote xml:id="lca8s8-d1e645-Qd1e311" source="http://scta.info/resource/rom2_24@1-8">per vos nomen dei blasphematur 
+          <lb ed="#P" n="8"/>inter gentes</quote>?
         </p>
         <p xml:id="lca8s8-d1e645-d1e311">
           Audi lector ipsum diuum 
           <lb ed="#P" n="9"/>Ambrosium super lucam libro 7 capitulo 
           <lb ed="#P" n="10"/>44 Quid virga nisi perferendae potes<lb ed="#P" break="no" n="11"/>tatis 
           insigne et ulciscendi instrumen<lb ed="#P" break="no" n="12"/>tum 
-          doloris? Ergo humilis domini <quote source="http://scta.info/resource/act8_33@1-6">in 
+          doloris? Ergo humilis domini <quote xml:id="lca8s8-d1e645-Qd1e333" source="http://scta.info/resource/act8_33@1-6">in 
           <lb ed="#P" n="13"/>humilitate enim iudicium eius subla<lb ed="#P" break="no" n="14"/>tum 
           est</quote>, humilis, inquam, preceptum 
           <lb ed="#P" n="15"/>domini discipuli eius humilitatis of<lb ed="#P" break="no" n="16"/>ficiis 
@@ -159,10 +159,10 @@
           <lb ed="#P" n="19"/>sed doctrinam humilitatis <sic>attolerent</sic>.
           <lb ed="#P" n="20"/>Quo loco humilitati putauit etiam pa<lb ed="#P" break="no" n="21"/>tientiam 
           copulandam: quia ipse Iuxta 
-          <lb ed="#P" n="22"/>testimonium Petri 1 Petri 2o <quote source="http://scta.info/resource/Ipetr2_23@2-9">cum 
+          <lb ed="#P" n="22"/>testimonium Petri 1 Petri 2o <quote xml:id="lca8s8-d1e645-Qd1e360" source="http://scta.info/resource/Ipetr2_23@2-9">cum 
           <lb ed="#P" n="23"/>malediceretur non maledicebat: cum 
           <lb ed="#P" n="24"/>percuteretur non percutiebat</quote>: hoc est dice<lb ed="#P" break="no" n="25"/>re: 
-          <quote source="http://scta.info/resource/Icor11_1@1-3">imitatores mei stote</quote>: ultionis studia 
+          <quote xml:id="lca8s8-d1e645-Qd1e369" source="http://scta.info/resource/Icor11_1@1-3">imitatores mei stote</quote>: ultionis studia 
           <lb ed="#P" n="26"/>deponite: insolentiam verberantium non) 
           <lb ed="#P" n="27"/>iniuriae relatione: sed magnanimitate pa<lb ed="#P" break="no" n="28"/>tientiae 
           supportate: Nemo in se debet 
@@ -172,7 +172,7 @@
           <pb ed="#P" n="203-r"/>
           <lb ed="#P" n="1"/>ut consumaret Samaritanos. Qui Iesum 
           <lb ed="#P" n="2"/>dominum intra ciuitatem suam recipere no<lb ed="#P" break="no" n="3"/>luerunt 
-          <quote source="http://scta.info/resource/lc9_55@1-9 http://scta.info/resource/lc9_56@1-8">conuersus increpans illos ait: Nes<lb ed="#P" break="no" n="4"/>citis 
+          <quote xml:id="lca8s8-d1e645-Qd1e394" source="http://scta.info/resource/lc9_55@1-9 http://scta.info/resource/lc9_56@1-8">conuersus increpans illos ait: Nes<lb ed="#P" break="no" n="4"/>citis 
           cuius spiritus estis, filius hominis non 
           <lb ed="#P" n="5"/>venit animas perdere sed saluas facere</quote>: Et 
           <lb ed="#P" n="6"/>parum infra: inquit de paulo: abiecit 

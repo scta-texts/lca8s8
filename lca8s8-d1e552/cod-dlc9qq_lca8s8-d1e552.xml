@@ -80,10 +80,10 @@
           Veritas enim euangelica vim ef<lb ed="#P" break="no" n="3"/>ficacissimam 
           cum habeat: splendore suo 
           <lb ed="#P" n="4"/>corda lapidea et ferrea comminuit iuxta il<lb ed="#P" break="no" n="5"/>lud 
-          Hieremiae capitulo 23: <quote source="http://scta.info/resource/ier23_29@1-14">Numquid non ver<lb ed="#P" break="no" n="6"/>ba 
+          Hieremiae capitulo 23: <quote xml:id="lca8s8-d1e552-Qd1e163" source="http://scta.info/resource/ier23_29@1-14">Numquid non ver<lb ed="#P" break="no" n="6"/>ba 
           mea sunt quasi ignis dicit dominus 
           <lb ed="#P" n="7"/>et quasi Malleus conterens petras</quote>? Rursus 
-          <lb ed="#P" n="8"/>Paulus ad hebraeos 4° <quote source="http://scta.info/resource/hebr4_12@1-30">viuus est enim ser<lb ed="#P" break="no" n="9"/>mo 
+          <lb ed="#P" n="8"/>Paulus ad hebraeos 4° <quote xml:id="lca8s8-d1e552-Qd1e172" source="http://scta.info/resource/hebr4_12@1-30">viuus est enim ser<lb ed="#P" break="no" n="9"/>mo 
           dei et efficax et penetrabilior omni 
           <lb ed="#P" n="10"/>gladio ancipiti et pertingens usque ad di<lb ed="#P" break="no" n="11"/>uisionem
           animae ac spiritus: compagum quoque 
@@ -95,7 +95,7 @@
           <lb ed="#P" n="14"/>testatur beatus petrus loquens de effica<lb ed="#P" break="no" n="15"/>tia 
           predicationis per quam fides susci<lb ed="#P" break="no" n="16"/>pitur 
           qua corda infidelium ab omni 
-          <lb ed="#P" n="17"/>errore mundantur sic ait Actuum 15: <quote source="http://scta.info/resource/act15_7@11-31 http://scta.info/resource/act15_8@1-14 http://scta.info/resource/act15_9@1-11">vi<lb ed="#P" n="18" break="no"/>ri 
+          <lb ed="#P" n="17"/>errore mundantur sic ait Actuum 15: <quote xml:id="lca8s8-d1e552-Qd1e196" source="http://scta.info/resource/act15_7@11-31 http://scta.info/resource/act15_8@1-14 http://scta.info/resource/act15_9@1-11">vi<lb ed="#P" n="18" break="no"/>ri 
           fratres vos scitis quoniam ab antiquis 
           <lb ed="#P" n="19"/>diebus Deus in nobis elegit per os meum 
           <lb ed="#P" n="20"/>audire gentes verb<subst><add place="above-line">um</add><del rend="strikethrough">orum</del></subst> euangelii et cre<lb ed="#P" break="no" n="21"/>dere, 
@@ -124,7 +124,7 @@
           <lb ed="#P" n="9"/>predicatione. Vnde tractans de verbi 
           <lb ed="#P" n="10"/>Dei efficacia, quo mundus ad Christum 
           <lb ed="#P" n="11"/>fuit conuersus inter caetera haec libro 1o c. 
-          <lb ed="#P" n="12"/>3 promit: simul vero atque piissima et 
+          <lb ed="#P" n="12"/>3 promit: <quote xml:id="lca8s8-d1e552-Qd1e268">simul vero atque piissima et 
           <lb ed="#P" n="13"/>pacificantissima saluatoris nostri doctrina 
           <lb ed="#P" n="14"/>apparuit multorum cultus Deorum habeba<lb ed="#P" break="no" n="15"/>tur: 
           bella cessabant: vniuersorum homi<lb ed="#P" break="no" n="16"/>num 
@@ -176,7 +176,7 @@
           <lb ed="#P" n="29"/>dominum coeli et terrae solis stellarum 
           <lb ed="#P" n="30"/>totiusque mundi creatorem colant atque 
           <pb ed="#P" n="174-r"/>
-          <lb ed="#P" n="1"/>sequantur etc. Idem docet in aliis locis eius<lb ed="#P" break="no" n="2"/>dem 
+          <lb ed="#P" n="1"/>sequantur</quote> etc. Idem docet in aliis locis eius<lb ed="#P" break="no" n="2"/>dem 
           operis et ante docuerat clemens libro 9 
           <lb ed="#P" n="3"/>ad Iacobum fratrem domini folio 47 
           <lb ed="#P" n="4"/>et 48
@@ -184,35 +184,35 @@
         <p xml:id="lca8s8-d1e552-d1e385">
           Rursus Diuus Hieronimus in 
           <lb ed="#P" n="5"/>Epitaphio Nepotiani ad Heliodorum in<lb ed="#P" break="no" n="6"/>quit:
-          Indus <pc type="virgula">/</pc> persa <pc type="virgula">/</pc> Gothus <pc type="virgula">/</pc> AEgiptius phi<lb ed="#P" break="no" n="7"/>losophantur. 
+          <quote xml:id="lca8s8-d1e552-Qd1e408">Indus <pc type="virgula">/</pc> persa <pc type="virgula">/</pc> Gothus <pc type="virgula">/</pc> AEgiptius phi<lb ed="#P" break="no" n="7"/>losophantur. 
           Bessorum feritas et Pellitorum 
           <lb ed="#P" n="8"/>turba populorum: qui mortuorum quondam in 
           <lb ed="#P" n="9"/>feriis id est parentalibus id est obsequiis parentum,
           <lb ed="#P" n="10"/>homines immolabant: stridorem suum 
           <lb ed="#P" n="11"/>in dulce crucis fregerunt melos et totius 
-          <lb ed="#P" n="12"/>mundi una vox christus est. haec ille.
+          <lb ed="#P" n="12"/>mundi una vox christus est</quote>. haec ille.
         </p>
         <p xml:id="lca8s8-d1e552-d1e414">
           cui 
           <lb ed="#P" n="13"/>concinuit Diuus Augustinus in Epistola 64 ad 
-          <lb ed="#P" n="14"/>Aurelium Episcopum: non ergo aspere (inquit) 
+          <lb ed="#P" n="14"/>Aurelium Episcopum: <quote xml:id="lca8s8-d1e552-Qd1e440">non ergo aspere (inquit) 
           <lb ed="#P" n="15"/>quantum <del rend="strikethrough">estimo</del> existimo: non duriter non 
           <lb ed="#P" n="16"/>modo imperioso ista tolluntur: magis docen<lb ed="#P" break="no" n="17"/>do 
           quam iubendo: magis monendo quam minan<lb ed="#P" break="no" n="18"/>do. 
           Sic enim agendum est cum multitudi<lb ed="#P" break="no" n="19"/>ne 
-          peccantium. Et infra: Itaque prius mone<lb ed="#P" break="no" n="20"/>buntur 
+          peccantium</quote>. Et infra: <quote xml:id="lca8s8-d1e552-Qd1e457">Itaque prius mone<lb ed="#P" break="no" n="20"/>buntur 
           scilicet ad credendum vel cessandum a ta<lb ed="#P" break="no" n="21"/>libus: 
           spiritales vel spiritualibus proximi id est 
           <lb ed="#P" n="22"/>qui respectu aliorum sunt magis rationis 
           <lb ed="#P" n="23"/>et spiritualium rerum capaces: vt sunt 
           <lb ed="#P" n="24"/>nobiles et principales domini: vt acquies<lb ed="#P" break="no" n="25"/>cant 
-          et consentiant et sic alii focilius atra<lb ed="#P" break="no" n="26"/>hentur: 
+          et consentiant et sic alii focilius atra<lb ed="#P" break="no" n="26"/>hentur</quote>: 
           haec est glosa cardinalis Turrecre<lb ed="#P" break="no" n="27"/>matae 
           super c. comensationes 44 distinctio 
           <lb ed="#P" n="28"/>quod est fragmentum eius epistolae post quod 
-          <lb ed="#P" n="29"/>subiicitur: quorum (scilicet) nobilium autorita<lb ed="#P" break="no" n="30"/>te 
+          <lb ed="#P" n="29"/>subiicitur: <quote xml:id="lca8s8-d1e552-Qd1e482">quorum (scilicet) nobilium autorita<lb ed="#P" break="no" n="30"/>te 
           et lenissimis quidem sed instantissimis 
-          <lb ed="#P" n="31"/>admonitionibus caetera multitudo frangatur 
+          <lb ed="#P" n="31"/>admonitionibus caetera multitudo frangatur</quote> 
           <lb ed="#P" n="32"/>haec Augustinus.
         </p>
         <p xml:id="lca8s8-d1e552-d1e461">
@@ -228,7 +228,7 @@
           Huic sententiae conuenit quod 
           <lb ed="#P" n="7"/>supra capite retulimus ex Gregorio et quod
           <lb ed="#P" n="8"/>idem diuus Gregorius scribit in c. qui 
-          <lb ed="#P" n="9"/>Syncera 45 distinctio. Quid utilitatis est
+          <lb ed="#P" n="9"/>Syncera 45 distinctio. <quote xml:id="lca8s8-d1e552-Qd1e519">Quid utilitatis est
           <lb ed="#P" n="10"/>quando et si contra longum vsum fuerint 
           <lb ed="#P" n="11"/>vetiti ad fidei conuersionem nihil profi<lb ed="#P" break="no" n="12"/>cit 
           aut cur infidelibus caerimonias suas 
@@ -236,21 +236,21 @@
           <lb ed="#P" n="14"/>aut penitus eas tollimus si per hoc eos lu<lb ed="#P" break="no" n="15"/>crari 
           non possumus? Agendum est ergo 
           <lb ed="#P" n="16"/>ut potius ratione et mansuetudine pro<lb ed="#P" break="no" n="17"/>uocati 
-          sequi nos velint non fugere etc 
+          sequi nos velint non fugere</quote> etc 
           <lb ed="#P" n="18"/>haec Gregorius paucis interpositis. Idem as<lb ed="#P" break="no" n="19"/>serit 
           in c. licet statim sequenti.
         </p>
         <p xml:id="lca8s8-d1e552-d1e511">
           Et Leo 
           <lb ed="#P" n="20"/>papa in c. Licet eadem distinctione. his verbis. 
-          <lb ed="#P" n="21"/>Plus erga corrigendos agat beneuolentia quam 
+          <lb ed="#P" n="21"/><quote xml:id="lca8s8-d1e552-Qd1e550">Plus erga corrigendos agat beneuolentia quam 
           <lb ed="#P" n="22"/>seueritas: plus cohortatio quam cominatio <pc type="virgula">/</pc> plus 
           <lb ed="#P" n="23"/>charitas quam potestas. Sed ab his qui quae 
           <lb ed="#P" n="24"/>sua sunt quaerunt non quae iesu christi fa<lb ed="#P" break="no" n="25"/>cile 
           ab hac lege disceditur: et dum domi<lb ed="#P" break="no" n="26"/>nari 
           magis quam consulere subditis placet: 
           <lb ed="#P" n="27"/>honor inflat in superbiam et quod proui<lb ed="#P" break="no" n="28"/>sum 
-          est ad concordiam, tendit ad noxam. 
+          est ad concordiam, tendit ad noxam</quote>. 
           <lb ed="#P" n="29"/>haec ille.
         </p>
         <p xml:id="lca8s8-d1e552-d1e536">
@@ -274,13 +274,13 @@
           autor summae confessorum in prima pre<lb ed="#P" break="no" n="12"/>fatione.
           Verba Vlrici asserentis parcen<lb ed="#P" break="no" n="13"/>dum 
           esse peccatoribus si per ignorantiam 
-          <lb ed="#P" n="14"/>offendant subijciam. Tertia causa est 
+          <lb ed="#P" n="14"/>offendant subijciam. <quote xml:id="lca8s8-d1e552-Qd1e626">Tertia causa est 
           <lb ed="#P" n="15"/>quando probabiliter presumitur de eorum 
           <lb ed="#P" n="16"/>correctione eoque peccant ex infirmitate 
-          <lb ed="#P" n="17"/>vel ignorantia et non obstinata malicia. 
+          <lb ed="#P" n="17"/>vel ignorantia et non obstinata malicia</quote>. 
           <lb ed="#P" n="18"/>haec ille. His congruit quod Diuus Grego<lb ed="#P" break="no" n="19"/>rius 
           respondit Augustino Angliae archie<lb ed="#P" break="no" n="20"/>piscopo 
-          libro 12 responsione 7 quia ve<lb ed="#P" break="no" n="21"/>ro 
+          libro 12 responsione 7 <quote xml:id="lca8s8-d1e552-Qd1e642">quia ve<lb ed="#P" break="no" n="21"/>ro 
           multi sunt in Anglorum gente qui 
           <lb ed="#P" n="22"/>dum adhuc in infidelitate essent huic ne<lb ed="#P" break="no" n="23"/>phando 
           coniugio dicuntur admixti ad 
@@ -306,7 +306,7 @@
           <lb ed="#P" n="12"/>his quae per ignorantiam foecerunt culpa 
           <lb ed="#P" n="13"/>aliquatenus toleranda est: ita est in his 
           <lb ed="#P" n="14"/>fortiter insequenda qui non metuunt 
-          <lb ed="#P" n="15"/>sciendo peccare. Haec Gregorius.
+          <lb ed="#P" n="15"/>sciendo peccare</quote>. Haec Gregorius.
         </p>
         <p xml:id="lca8s8-d1e552-d1e655">
           Ecce Gre<lb ed="#P" break="no" n="16"/>gorius 

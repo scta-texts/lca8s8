@@ -188,7 +188,7 @@
         <p xml:id="lca8s8-d1e566-d1e455">
           Quibus adiungimus hanc ratio<lb ed="#P" break="no" n="29"/>nem 
           uniuersalem: ne (scilicet) Deus et san<lb ed="#P" break="no" n="30"/>cta 
-          eius ecclesia sine qua <quote source="http://scta.info/resource/Itim2_4@3-11">vult homines 
+          eius ecclesia sine qua <quote xml:id="lca8s8-d1e566-Qd1e474" source="http://scta.info/resource/Itim2_4@3-11">vult homines 
           <lb ed="#P" n="31"/>saluos fieri et ad agnitionem venire ve<lb ed="#P" break="no" n="32"/>ritatis</quote>
           frustrati remaneant.
         </p>
@@ -236,7 +236,7 @@
           <lb ed="#P" n="5"/>et gratiose: quod si noluerint recipere Deum 
           <lb ed="#P" n="6"/>solum iudicem habent. Qui enim non 
           <lb ed="#P" n="7"/>crediderint diuino iudicio reseruantur 
-          <lb ed="#P" n="8"/>iuxta illud Marci ultimo <quote source="http://scta.info/resource/mc16_16@8-12">qui vero non cre<lb ed="#P" break="no" n="9"/>diderit 
+          <lb ed="#P" n="8"/>iuxta illud Marci ultimo <quote xml:id="lca8s8-d1e566-Qd1e584" source="http://scta.info/resource/mc16_16@8-12">qui vero non cre<lb ed="#P" break="no" n="9"/>diderit 
           condemnabitur</quote>.
         </p>
         <p xml:id="lca8s8-d1e566-d1e569">
@@ -301,7 +301,7 @@
           <lb ed="#P" n="28"/>supra late probatum est: sequitur quod si ec<lb ed="#P" break="no" n="29"/>clesia 
           eos adoptare vult in filios Dei: hoc 
           <lb ed="#P" n="30"/>esse debeat ipsis voluntarie consentienti<lb ed="#P" break="no" n="31"/>bus 
-          iuxta illud Ioanis 1o: <quote source="http://scta.info/resource/io1_12@5-10">Dedit eis potes<lb ed="#P" break="no" n="32"/>tatem 
+          iuxta illud Ioanis 1o: <quote xml:id="lca8s8-d1e566-Qd1e728" source="http://scta.info/resource/io1_12@5-10">Dedit eis potes<lb ed="#P" break="no" n="32"/>tatem 
           filios Dei fieri</quote> hoc est in sua po<pb ed="#P" n="179-v"/><lb ed="#P" break="no" n="1"/>testate 
           liberi arbitrii reliquit ut si volue<lb ed="#P" break="no" n="2"/>rint 
           fiant filii Dei. Vnde Ambrosius 
@@ -309,7 +309,7 @@
           <lb ed="#P" n="4"/>elegit 15, q. 1, c. Non est Vnde vo<lb ed="#P" break="no" n="5"/>luntarie 
           sacramentum baptismi susci<lb ed="#P" break="no" n="6"/>piendo 
           efficiuntur filii Dei adoptiui 
-          <lb ed="#P" n="7"/>secundum illud ad Romanos 8o <quote source="http://scta.info/resource/rom8_15@10-18">accepistis <seg type="correction">spiritu<subst><del rend="strikethrough">s</del><add place="above-line">m</add></subst></seg> 
+          <lb ed="#P" n="7"/>secundum illud ad Romanos 8o <quote xml:id="lca8s8-d1e566-Qd1e750" source="http://scta.info/resource/rom8_15@10-18">accepistis <seg type="correction">spiritu<subst><del rend="strikethrough">s</del><add place="above-line">m</add></subst></seg> 
           <lb ed="#P" n="8"/>adoptionis filiorum Dei in quo clamamus 
           <lb ed="#P" n="9"/>abba pater</quote>. Cum autem potestas haec quae 
           <lb ed="#P" n="10"/>in ecclesia est euangelium per orbem prae<lb ed="#P" break="no" n="11"/>dicandi 
@@ -322,7 +322,7 @@
           <lb ed="#P" n="17"/>ipsorum infidelium secundum sanctum thomam 3 
           <lb ed="#P" n="18"/>pars q. 8 articulo 3 ad 1m Et preter hoc 
           <lb ed="#P" n="19"/>et casus sex supra relatos nihil ad ec<lb ed="#P" break="no" n="20"/>clesiam 
-          <quote source="http://scta.info/resource/Icor5_12@4-9">de his qui foris sunt iudicare</quote> 
+          <quote xml:id="lca8s8-d1e566-Qd1e792" source="http://scta.info/resource/Icor5_12@4-9">de his qui foris sunt iudicare</quote> 
           <lb ed="#P" n="21"/>prout plenissime in superioribus fuit 
           <lb ed="#P" n="22"/>probarum: sequitur quod talis potestas aut 
           <lb ed="#P" n="23"/>iurisdictio: siue ius predicandi: possit 
@@ -423,7 +423,7 @@
           prout ex dictis iam patet: et alibi co<lb ed="#P" break="no" n="8"/>piosius 
           monstrauimus. Et haec colligun<lb ed="#P" break="no" n="9"/>tur 
           ex mente beati Chrisostomi exponen<lb ed="#P" break="no" n="10"/>tis 
-          illud, <quote source="http://scta.info/resource/mt16_19@1-4">tibi dabo claues</quote> etc Matthei 
+          illud, <quote xml:id="lca8s8-d1e566-Qd1e1016" source="http://scta.info/resource/mt16_19@1-4">tibi dabo claues</quote> etc Matthei 
           <lb ed="#P" n="11"/>16 homilia 51 in opere inperfecto: hunc 
           <lb ed="#P" n="12"/>autem scilicet Petrum vniuerso terrarum orbi 
           <lb ed="#P" n="13"/>Christus preposuit ut tam doctoris quam fi<lb ed="#P" break="no" n="14"/>lii 
@@ -443,7 +443,7 @@
           id est infidelium quae tamen blan<lb ed="#P" break="no" n="28"/>dimentis 
           alliiciendae et adducendae 
           <lb ed="#P" n="29"/>sunt per christi preconium ut ouile ecclesiae 
-          <lb ed="#P" n="30"/>ingrediantur iuxta illud Ioanis 10 <quote source="http://scta.info/resource/io10_16@1-15">alias 
+          <lb ed="#P" n="30"/>ingrediantur iuxta illud Ioanis 10 <quote xml:id="lca8s8-d1e566-Qd1e1062" source="http://scta.info/resource/io10_16@1-15">alias 
           <lb ed="#P" n="31"/>oues habeo quae non sunt ex hoc ouili: et
           <lb ed="#P" n="32"/>illas oportet me adducere</quote>. Quae quidem sunt 
           <pb ed="#P" n="181-v"/>

@@ -100,7 +100,7 @@
           and <name xml:id="lca8s8-d1e210-Nd1e174">Barnabas</name>
           bear witness in <ref xml:id="lca8s8-d1e210-Rd1e18x" corresp="#lca8s8-d1e210-Qd1e178">Acts ch. 14,</ref>
           saying:
-          <quote xml:id="lca8s8-d1e210-Qd1e178" source="http://scta.info/resource/act14_15@1-11">that God, namely, in past generations
+          <quote xml:id="lca8s8-d1e210-Qd1e178">that God, namely, in past generations
             allowed all the nations to walk in their own ways</quote> —
           that is, their various rites and ceremonies of idols.
           This <ref xml:id="lca8s8-d1e210-Rd1e188">Ambrose treats at length
@@ -115,7 +115,7 @@
           peoples who surpassed the other nations of the world
           in their foul worship of idols and in other crimes.
           On the contrary, God said:
-          <quote xml:id="lca8s8-d1e210-Qd1e209" source="http://scta.info/resource/deut23_7@1-15">You shall not abhor the Edomite,
+          <quote xml:id="lca8s8-d1e210-Qd1e209">You shall not abhor the Edomite,
             for he is your brother.
             Nor Egypt, for you were a stranger in his land.</quote>
           <ref xml:id="lca8s8-d1e210-Rd1e217" corresp="#lca8s8-d1e210-Qd1e209">Deuteronomy 27.</ref>
@@ -136,10 +136,10 @@
         </p>
 
         <p xml:id="lca8s8-d1e210-d1e259">
-          <quote xml:id="lca8s8-d1e210-Qd1e261" source="http://scta.info/resource/deut20_10@1-10">If at any time you approach a city to besiege it,
+          <quote xml:id="lca8s8-d1e210-Qd1e261">If at any time you approach a city to besiege it,
           you shall first offer it peace.</quote>
           And further on:
-          <quote xml:id="lca8s8-d1e210-Qd1e268" source="http://scta.info/resource/deut20_15@1-21 http://scta.info/resource/deut20_16@1-11 http://scta.info/resource/deut20_17@1-5">Thus you shall do to all the cities that are very far from you,
+          <quote xml:id="lca8s8-d1e210-Qd1e268">Thus you shall do to all the cities that are very far from you,
             and that are not among those cities which you are about to receive
             as your possession.
             But of those cities that shall be given to you,
@@ -203,9 +203,9 @@
           with the women of that region and worshipped idols,
           and thereby the wrath of God came upon them;
           for which reason the Lord commanded them:
-          let the Midianites feel that you are their enemies,
+          <quote xml:id="lca8s8-d1e210-Qd1e430">let the Midianites feel that you are their enemies,
           and strike them,
-          for they acted in a hostile manner against you.
+          for they acted in a hostile manner against you</quote>.
           <ref xml:id="lca8s8-d1e210-Rd1e410">Numbers ch. 16.</ref>
           <note place="rm" hand="F">
             <quote xml:id="lca8s8-d1e210-Qd1e403">The children of Israel could make war
@@ -241,7 +241,7 @@
           and in the <ref xml:id="lca8s8-d1e210-Rd1e475" target="http://scta.info/resource/wef6td-d1e1612-d1e301">rule which is iure de regulis iuris,
           Book 69, with similar passages.</ref>
           These men therefore err,
-          knowing neither the scriptures nor the power of God.
+          <quote xml:id="lca8s8-d1e210-Qd1e511">knowing neither the scriptures nor the power of God</quote>.
         </p>
 
         <p xml:id="lca8s8-d1e210-d1e483">
@@ -597,9 +597,9 @@
           Again, <ref xml:id="lca8s8-d1e210-Rd1e1164">Augustine in his Questions on Exodus,
           read in 14 q. 5, c. dixit dominus,</ref>
           <quote xml:id="lca8s8-d1e210-Qd1e1169">The Lord said (he writes) to Moses:
-            let every man ask of his neighbor
+            <quote xml:id="lca8s8-d1e210-Qd1e1248">let every man ask of his neighbor
             and every woman of her neighbor,
-            vessels of silver and of gold and clothing —
+            vessels of silver and of gold</quote> and clothing —
             no one from this ought to think an example is being given
             for despoiling one's neighbor in this manner.
             For the Lord commanded this,

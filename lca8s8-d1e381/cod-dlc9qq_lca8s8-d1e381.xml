@@ -182,7 +182,7 @@
           <lb ed="#P" n="2"/>4m. dicendum quod dominus praecepit quod apostoli
           <lb ed="#P" n="3"/>pedes excutiant a puluere in testimonium
           <lb ed="#P" n="4"/>eorum, eos non recipiunt. Vnde <ref xml:id="lca8s8-d1e381-Rd1e435">Mar<lb ed="#P" break="no" n="5"/>ci</ref>
-          6.<!--How to cite quotes within quotes?--> dicitur: <quote source="http://scta.info/resource/mc6_11@11-14">excutite puluerem de pedibus</quote>
+          6.<!--How to cite quotes within quotes?--> dicitur: <quote xml:id="lca8s8-d1e381-Qd1e453" source="http://scta.info/resource/mc6_11@11-14">excutite puluerem de pedibus</quote>
           <add place="margin-right" hand="F">ex S. Thoma probatur quod
             infideles cogendi non sunt vt
             audiant predicatores</add>
@@ -191,14 +191,14 @@
           <lb ed="#P" n="8"/>ad contestationem terreni laboris quem
           <lb ed="#P" n="9"/>pro eis innaniter susceperunt. Et hoc
           <lb ed="#P" n="10"/>testimonium ordinatur ad diuinum ju<lb ed="#P" break="no" n="11"/>dicium.
-          Vnde sequitur <ref xml:id="lca8s8-d1e381-Rd1e460">Matthe. 10</ref>. <quote source="http://scta.info/resource/mt10_15@1-15">amen
+          Vnde sequitur <ref xml:id="lca8s8-d1e381-Rd1e460">Matthe. 10</ref>. <quote xml:id="lca8s8-d1e381-Qd1e477" source="http://scta.info/resource/mt10_15@1-15">amen
           <lb ed="#P" n="12"/>dico vobis tolerabilius erit terrae Sodomo<lb ed="#P" break="no" n="13"/>rum
           et Gomorraeorum in die judicij: quam illi
           <lb ed="#P" n="14"/>ciuitati</quote>. Ab illis ergo dominus discipulis
           <lb ed="#P" n="15"/>suis mandat vt non recepti recedamus:
           <lb ed="#P" n="16"/>qui finali judicio pro suis sceleribus reser<lb ed="#P" break="no" n="17"/>uantur:
           sicut sunt infideles de quibus
-          <lb ed="#P" n="18"/>dicitur <ref xml:id="lca8s8-d1e381-Rd1e477">1. ad corinth. 5</ref>. <quote source="http://scta.info/resource/Icor5_13@1-7">eos qui foris
+          <lb ed="#P" n="18"/>dicitur <ref xml:id="lca8s8-d1e381-Rd1e477">1. ad corinth. 5</ref>. <quote xml:id="lca8s8-d1e381-Qd1e498" source="http://scta.info/resource/Icor5_13@1-7">eos qui foris
           <lb ed="#P" n="19"/>sunt judicabit deus</quote>. Sed de his qui intus
           <lb ed="#P" n="20"/>sunt scilicet fidelibus: judicium ecclesiae commit<lb ed="#P" break="no" n="21"/>titur.
           Vnde si aliquis in societate fide<lb ed="#P" break="no" n="22"/>lium

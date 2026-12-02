@@ -130,11 +130,11 @@
           Vnde sic primo <ref xml:id="lca8s8-d1e223-Rd1e295">in capite 6</ref>. do<lb ed="#P" break="no" n="16"/>cet
           christianos contempta morte et omni cru<lb ed="#P" break="no" n="17"/>ciatu
           christi verum deum debere profiteri. Ad<lb ed="#P" break="no" n="18"/>ducens
-          illud <ref xml:id="lca8s8-d1e223-Rd1e303">Matthe. 10</ref>: <quote xml:id="lca8s8-d1e223-Qd1e306"><quote source="http://scta.info/resource/mt10_37@1-12">qui diligit patrem
+          illud <ref xml:id="lca8s8-d1e223-Rd1e303">Matthe. 10</ref>: <quote xml:id="lca8s8-d1e223-Qd1e306"><quote xml:id="lca8s8-d1e223-Qd1e32a" source="http://scta.info/resource/mt10_37@1-12">qui diligit patrem
           <lb ed="#P" n="19"/>aut matrem plusquam me non est me dignus</quote>. Re<lb ed="#P" break="no" n="20"/>dempti
           enim et viuificati christi sanguine: nihil
           <lb ed="#P" n="21"/>Christo preponere debemus. In Euangelio enim
-          <lb ed="#P" n="22"/>dominus loquitur: <quote source="http://scta.info/resource/mt10_37@1-12">qui diligit patrem aut
+          <lb ed="#P" n="22"/>dominus loquitur: <quote xml:id="lca8s8-d1e223-Qd1e334" source="http://scta.info/resource/mt10_37@1-12">qui diligit patrem aut
           <lb ed="#P" n="23"/>matrem plusquam me non est me dignus</quote></quote> et caetera. Et
           <lb ed="#P" n="24"/>in <ref xml:id="lca8s8-d1e223-Rd1e321">capite 7</ref>. <quote xml:id="lca8s8-d1e223-Qd1e323">inquit: ereptos de faucibus diaboli
           <lb ed="#P" n="25"/>et de laqueis seculi liberatos: non debere denuo
@@ -172,7 +172,7 @@
           <lb ed="#P" n="17"/>indignari: quod iussit prorsus omnes illos inter<lb ed="#P" break="no" n="18"/>fici
           etiam si filius vel frater essent qui sua<lb ed="#P" break="no" n="19"/>derent
           reuerti alios ad idolatriam <ref xml:id="lca8s8-d1e223-Rd1e421">Deuteronomij 13</ref>. Sic
-          <lb ed="#P" n="20"/>enim ait scriptura quod <quote source="http://scta.info/resource/deut13_6@1-35 http://scta.info/resource/deut13_8@1-10 http://scta.info/resource/deut13_9@4-9">si rogauerit te frater tuus
+          <lb ed="#P" n="20"/>enim ait scriptura quod <quote xml:id="lca8s8-d1e223-Qd1e452" source="http://scta.info/resource/deut13_6@1-35 http://scta.info/resource/deut13_8@1-10 http://scta.info/resource/deut13_9@4-9">si rogauerit te frater tuus
           <lb ed="#P" n="21"/>aut filius tuus, aut filia tua, aut vxor tua
           <lb ed="#P" n="22"/>quae est in sinu tuo, aut amicus tuus qui
           <lb ed="#P" n="23"/>aequalis est animae tuae latenter dicens: eamus
@@ -192,7 +192,7 @@
           <pb ed="#P" n="74-r"/>
           <lb ed="#P" n="1"/>deus dabit tibi ad habitandum: dicentes
           <lb ed="#P" n="2"/>aliquos egressi sunt filij Belial de medio
-          <lb ed="#P" n="3"/>tui: et auerterunt habitatores orbis t?? <quote source="http://scta.info/resource/deut13_13@13-19 http://scta.info/resource/deut13_14@1-11 http://scta.info/resource/deut13_15@1-11">atque
+          <lb ed="#P" n="3"/>tui: et auerterunt habitatores orbis t?? <quote xml:id="lca8s8-d1e223-Qd1e508" source="http://scta.info/resource/deut13_13@13-19 http://scta.info/resource/deut13_14@1-11 http://scta.info/resource/deut13_15@1-11">atque
           <lb ed="#P" n="4"/>dixerunt: eamus et seruiamus dijs alienis
           <lb ed="#P" n="5"/>quaere diligenter et rei veritate perspec<lb ed="#P" break="no" n="6"/>ta
           si inueneris certum esse: statim percu<lb ed="#P" break="no" n="7"/>ties
@@ -202,8 +202,8 @@
         <p xml:id="lca8s8-d1e223-d1e492">
           Et loquitur
           <lb ed="#P" n="9"/>de ipsis hebraeis habitantibus eandem ur<lb ed="#P" break="no" n="10"/>bem.
-          Vt patet ibi <quote source="http://scta.info/resource/deut13_12@3-6">in vna Vrbium tuarum</quote>
-          <lb ed="#P" n="11"/>et ibi <quote source="http://scta.info/resource/deut13_13@8-12">et auerterunt scilicet a fide ad ido<lb ed="#P" break="no" n="12"/>la
+          Vt patet ibi <quote xml:id="lca8s8-d1e223-Qd1e528" source="http://scta.info/resource/deut13_12@3-6">in vna Vrbium tuarum</quote>
+          <lb ed="#P" n="11"/>et ibi <quote xml:id="lca8s8-d1e223-Qd1e533" source="http://scta.info/resource/deut13_13@8-12">et auerterunt scilicet a fide ad ido<lb ed="#P" break="no" n="12"/>la
           colenda habitatores vrbis tuae</quote>. Item
           <lb ed="#P" n="13"/>patet de chananacis idolatris non loqui:
           <lb ed="#P" n="14"/>quoniam ad ingressum in terram promis<lb ed="#P" break="no" n="15"/>sionis

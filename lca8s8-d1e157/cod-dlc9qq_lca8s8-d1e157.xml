@@ -134,7 +134,7 @@
             ecclesia catholica veritas conspicitur 
             <lb ed="#P" n="16"/>apud se esse locum scilicet infidelium dominus 
             <lb ed="#P" n="17"/>prohibet</quote>. Et infra: <quote xml:id="lca8s8-d1e157-Qd1e337">de agni hostia dominus 
-              <lb ed="#P" n="18"/>precipit dicens: <quote source="http://scta.info/resource/ex12_46@1-10">in una domo comedetis: neque 
+              <lb ed="#P" n="18"/>precipit dicens: <quote xml:id="lca8s8-d1e157-Qd1e348" source="http://scta.info/resource/ex12_46@1-10">in una domo comedetis: neque 
               <lb ed="#P" n="19"/>afferetis de carnibus eius extra fores</quote></quote>: hoc est 
           <lb ed="#P" n="20"/>non communicabitis eas infidelibus quoniam 
           <lb ed="#P" n="21"/>hi extra fores ecclesiae sunt carentes (scilicet)
@@ -205,7 +205,7 @@
           <lb ed="#P" n="11"/>ecclesiam sunt, de quibus nihil ad ecclesiam
           <lb ed="#P" n="12"/>pertinet. Sicut <ref xml:id="lca8s8-d1e157-Rd1e520"><name xml:id="lca8s8-d1e157-Nd1e521">Paulus</name></ref> paucis fidelibus 
           <lb ed="#P" n="13"/>inter innumeros paganos viuentibus inquit: 
-          <lb ed="#P" n="14"/><quote xml:id="lca8s8-d1e157-Qd1e527"><quote source="http://scta.info/resource/Icor5_12@10-17">non ne de his qui intus sunt vos judicatis</quote>? 
+          <lb ed="#P" n="14"/><quote xml:id="lca8s8-d1e157-Qd1e527"><quote xml:id="lca8s8-d1e157-Qd1e539" source="http://scta.info/resource/Icor5_12@10-17">non ne de his qui intus sunt vos judicatis</quote>? 
             <lb ed="#P" n="15"/>Ac si aperte diceret: de alijs qui foris sunt
             <lb ed="#P" n="16"/>id est infidelibus non judicatis nec debetis 
             <lb ed="#P" n="17"/>judicare cum talium judicium deus sibi 
@@ -373,14 +373,14 @@
         </p>
         <p xml:id="lca8s8-d1e157-d1e949">
           His consonat quod scribit <ref xml:id="lca8s8-d1e157-Rd1e951">Ca<lb ed="#P" break="no" n="26"/>jetanus
-            exponens illa verba apostoli</ref>: <quote xml:id="lca8s8-d1e157-Qd1e956"><quote source="http://scta.info/resource/Icor5_12@1-9">Quid 
+            exponens illa verba apostoli</ref>: <quote xml:id="lca8s8-d1e157-Qd1e956"><quote xml:id="lca8s8-d1e157-Qd1e984" source="http://scta.info/resource/Icor5_12@1-9">Quid 
               <lb ed="#P" n="27"/>mihi de his qui foris sunt judicare</quote>. Christi<lb ed="#P" break="no" n="28"/>anos
               (inquit) tanquam subiectos suo judicio pu<lb ed="#P" break="no" n="29"/>nit:
               non christianos autem tamquam foris, tamquam 
               <lb ed="#P" n="30"/>extra jurisdictionem suam <seg type="correction">existen<subst hand="B"><del rend="strikethrough">s</del><add place="above-line">tes</add></subst></seg> non pu<lb ed="#P" break="no" n="31"/>nit:
               quia non expectat ad illum judicare 
               <pb ed="#P" n="54-r"/>
-              <lb ed="#P" n="1"/>illos. <quote source="http://scta.info/resource/Icor5_12@10-17">Non ne de his qui intus sunt vos ju<lb ed="#P" break="no" n="2"/>dicatis</quote>.
+              <lb ed="#P" n="1"/>illos. <quote xml:id="lca8s8-d1e157-Qd1e1010" source="http://scta.info/resource/Icor5_12@10-17">Non ne de his qui intus sunt vos ju<lb ed="#P" break="no" n="2"/>dicatis</quote>.
               Manifestat discrectionem qua foecit 
               <lb ed="#P" n="3"/>ex communi vsu judicum. Pronomen enim 
               <lb ed="#P" n="4"/>vos demonstrat homines cum exercent offici<lb ed="#P" break="no" n="5"/>um

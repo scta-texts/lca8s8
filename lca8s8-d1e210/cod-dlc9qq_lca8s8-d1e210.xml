@@ -176,7 +176,7 @@
             Amalechitas filii 
             israel poterant 
             debellare</quote></note>
-          <lb ed="#P" n="16"/><quote source="http://scta.info/resource/num25_17@1-7 http://scta.info/resource/num25_18@1-7">vos sentiant Madianitae: et percutite eos: quia 
+          <lb ed="#P" n="16"/><quote xml:id="lca8s8-d1e210-Qd1e430" source="http://scta.info/resource/num25_17@1-7 http://scta.info/resource/num25_18@1-7">vos sentiant Madianitae: et percutite eos: quia 
           <lb ed="#P" n="17"/>ipsi hostiliter egerunt contra vos</quote> <ref xml:id="lca8s8-d1e210-Rd1e410">Numerorum c. 16</ref>. 
         </p>
         <p xml:id="lca8s8-d1e210-d1e413">
@@ -201,7 +201,7 @@
           et <ref xml:id="lca8s8-d1e210-Rd1e468" target="http://scta.info/resource/bgy6gt-d1e81-d1e275">l. ius singulare. ff de legibus</ref>, et <ref xml:id="lca8s8-d1e210-Rd1e470" target="http://scta.info/resource/bgy6gt-d1e4980-d1e108">l. 1. ff 
           <lb ed="#P" n="3"/>ad municipia</ref>. Et in <ref xml:id="lca8s8-d1e210-Rd1e475" target="http://scta.info/resource/wef6td-d1e1612-d1e301">regula quae jure de re<lb ed="#P" break="no" n="4"/>gulis
           juris, Libro 69, cum similibus</ref>. Errant ergo 
-          <lb ed="#P" n="5"/>isti <quote source="http://scta.info/resource/mt22_29@7-11">nescientes scripturas neque virtutem dei</quote>.
+          <lb ed="#P" n="5"/>isti <quote xml:id="lca8s8-d1e210-Qd1e511" source="http://scta.info/resource/mt22_29@7-11">nescientes scripturas neque virtutem dei</quote>.
         </p>
         <p xml:id="lca8s8-d1e210-d1e483">
           <lb ed="#P" n="6"/>Neque magis vige<subst hand="B"><del rend="strikethrough">nt</del><add place="in-line">s</add></subst> quod adducunt ex <ref xml:id="lca8s8-d1e210-Rd1e491">lirano
@@ -490,7 +490,7 @@
           Rursus 
           <lb ed="#P" n="30"/><ref xml:id="lca8s8-d1e210-Rd1e1164">Augustinus in quaestionibus super exodum: quod 
           <lb ed="#P" n="31"/>legitur 14. q. 5. c. dixit dominus</ref>. <quote xml:id="lca8s8-d1e210-Qd1e1169">Dixit dominus
-          <lb ed="#P" n="32"/>(inquit) ad Moysem: <quote source="http://scta.info/resource/ex11_2@5-19">petat vir a proximo et mu<lb ed="#P" break="no" n="33"/>lier
+          <lb ed="#P" n="32"/>(inquit) ad Moysem: <quote xml:id="lca8s8-d1e210-Qd1e1248" source="http://scta.info/resource/ex11_2@5-19">petat vir a proximo et mu<lb ed="#P" break="no" n="33"/>lier
           a proxima vasa argentea, et aurea</quote> et vestem
           <pb ed="#P" n="72-r"/>
           <lb ed="#P" n="1"/>non hinc quisque sumendum exemplum puta<lb ed="#P" break="no" n="2"/>re

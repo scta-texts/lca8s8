@@ -72,7 +72,7 @@
           <lb ed="#P" n="16"/>Haec probantur ex verbis <name xml:id="lca8s8-d1e460-Nd1e142">domini</name> <ref xml:id="lca8s8-d1e460-Rd1e144">Matthe.
           <lb ed="#P" n="17"/>13</ref>. dum prohibet euelli <seg>zizania<del rend="strikethrough" hand="AB">m</del></seg> ne
           <lb ed="#P" n="18"/>forte simul etiam euellatur triticum.
-          <lb ed="#P" n="19"/><quote source="http://scta.info/resource/mt13_28@12-15">Vis (inquiunt apostoli) sus et colligimus</quote>
+          <lb ed="#P" n="19"/><quote xml:id="lca8s8-d1e460-Qd1e162" source="http://scta.info/resource/mt13_28@12-15">Vis (inquiunt apostoli) sus et colligimus</quote>
           <lb ed="#P" n="20"/><seg>ea<del rend="strikethrough" hand="AB">m</del></seg>? Et ait<quote xml:id="lca8s8-d1e460-Qd1e165" source="http://scta.info/resource/mt13_29@3-13 http://scta.info/resource/mt13_30@1-6">non ne forte colligentes zi<lb ed="#P" break="no" n="21"/>zania
           <subst hand="AB"><del rend="strikethrough">euandi cecis</del><add place="above-line">eradicetis</add></subst> simul et triticum.
           <lb ed="#P" n="22"/>Sinite <seg>vutra<del rend="strikethrough" hand="B">m</del>que</seg> crescere vsque in messem</quote>

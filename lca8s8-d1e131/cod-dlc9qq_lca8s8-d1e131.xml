@@ -102,7 +102,7 @@
           nunc eorum qui exteriores sunt allo quor: 
           <lb ed="#P" n="21"/>id enim leges meas excederet. Superuacaneum 
           <lb ed="#P" n="22"/>igitur christi precepta illis iniungerim qui 
-          <lb ed="#P" n="23"/>extra christi aulam deuagantur. <quote source="http://scta.info/resource/rom3_19@4-12">Quaecumque 
+          <lb ed="#P" n="23"/>extra christi aulam deuagantur. <quote xml:id="lca8s8-d1e131-Qd1e242" source="http://scta.info/resource/rom3_19@4-12">Quaecumque 
           <lb ed="#P" n="24"/>enim lex disserit his qui sub lege sunt disserit</quote></quote>. 
           <lb ed="#P" n="25"/>haec ille. 
           <note type="marginal-note" place="margin-right" hand="F">Augustinus</note>
@@ -151,7 +151,7 @@
           <lb ed="#P" n="25"/>non attinet ad me in his judicare: sed de 
           <lb ed="#P" n="26"/>his qui intus sunt in ecclesia proffessione 
           <lb ed="#P" n="27"/>et nomine: nonne vos judicatis? Vtique, et 
-          <lb ed="#P" n="28"/><quote source="http://scta.info/resource/Icor5_13@2-7">eos qui foris sunt deus tantum judi<lb ed="#P" break="no" n="29"/>cabit</quote>:
+          <lb ed="#P" n="28"/><quote xml:id="lca8s8-d1e131-Qd1e399" source="http://scta.info/resource/Icor5_13@2-7">eos qui foris sunt deus tantum judi<lb ed="#P" break="no" n="29"/>cabit</quote>:
           non nobis commisit vt eos nunc judi<lb ed="#P" break="no" n="30"/>cemus</quote></quote> 
           et caetera. Haec omnia ex Ricardo. 
         </p>

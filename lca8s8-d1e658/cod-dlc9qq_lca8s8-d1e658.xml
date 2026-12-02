@@ -78,9 +78,9 @@
         <p xml:id="lca8s8-d1e658-d1e142">
           Et huiusmodi 
           <lb ed="#P" n="5"/>est regnum christi iuxta illud Zachariae 
-          <lb ed="#P" n="6"/>prophetae c. 9 et Matthei 22. <quote source="http://scta.info/resource/zac9_9@8-12">Ecce rex 
+          <lb ed="#P" n="6"/>prophetae c. 9 et Matthei 22. <quote xml:id="lca8s8-d1e658-Qd1e158" source="http://scta.info/resource/zac9_9@8-12">Ecce rex 
           <lb ed="#P" n="7"/>tuus venit tibi mansuetus</quote>. Et illud Esaiae 
-          <lb ed="#P" n="8"/>c. 42. <quote source="http://scta.info/resource/is42_2@1-10 http://scta.info/resource/is42_3@1-9">non clamabit nec accipiet personam 
+          <lb ed="#P" n="8"/>c. 42. <quote xml:id="lca8s8-d1e658-Qd1e165" source="http://scta.info/resource/is42_2@1-10 http://scta.info/resource/is42_3@1-9">non clamabit nec accipiet personam 
           <lb ed="#P" n="9"/>nec audietur foris vox eius: calamum 
           <lb ed="#P" n="10"/>cassatum (quod Hieronimus interpretatur 
           <lb ed="#P" n="11"/>Iudaeos) non conteret: et <unclear>linum<!-- possibly corrected --></unclear> fumigans 
@@ -88,7 +88,7 @@
           <lb ed="#P" n="13"/>verba interpretantur euangelistae de ap<lb ed="#P" break="no" n="14"/>prehensione 
           possessionis regni christi: vt 
           <lb ed="#P" n="15"/>apparet Matthei 12. Et ex Esaiae c. 2. 
-          <lb ed="#P" n="16"/><quote source="http://scta.info/resource/is2_2@1-22 http://scta.info/resource/is2_3@1-6">erit inquit in nouissimis diebus prepara<lb ed="#P" break="no" n="17"/>tus 
+          <lb ed="#P" n="16"/><quote xml:id="lca8s8-d1e658-Qd1e188" source="http://scta.info/resource/is2_2@1-22 http://scta.info/resource/is2_3@1-6">erit inquit in nouissimis diebus prepara<lb ed="#P" break="no" n="17"/>tus 
           mons id est christus; (mons inquam) 
           <lb ed="#P" n="18"/>domus domini hoc est ecclesia catholica et 
           <lb ed="#P" n="19"/>fluent ad eum omnes gentes: et ibunt po<lb ed="#P" break="no" n="20"/>puli 
@@ -100,14 +100,14 @@
           statuam (hoc est) omnia imperia et 
           <lb ed="#P" n="26"/>creuit quousque mons magnus effectus oc<lb ed="#P" break="no" n="27"/>cupavit 
           orbem iuxta verba Danielis c 2 
-          <lb ed="#P" n="28"/>Nota illa verba Esaiae. <quote source="http://scta.info/resource/is2_2@17-22 http://scta.info/resource/is2_3@1-6">Et fluent ad eum 
+          <lb ed="#P" n="28"/>Nota illa verba Esaiae. <quote xml:id="lca8s8-d1e658-Qd1e219" source="http://scta.info/resource/is2_2@17-22 http://scta.info/resource/is2_3@1-6">Et fluent ad eum 
           <lb ed="#P" n="29"/>omnes gentes et ibunt populi multi: et di<lb ed="#P" break="no" n="30"/>cent</quote> 
           <quote xml:id="lca8s8-d1e658-Qd1e207" source="http://scta.info/resource/is2_3@7-7">venite</quote> etc. Haec verba omnem vim 
           <lb ed="#P" n="31"/>omnem terrorem excludunt et voluntatem 
           <lb ed="#P" n="32"/><seg type="correction"><del rend="strikethrough">ex</del>spontaneam</seg> veniendi ad ouile christi sig<pb ed="#P" n="205-r"/><lb ed="#P" n="1"/>nificant: 
           ita bella nostra quae pretextu 
           <lb ed="#P" n="2"/>conuellendi idolatriam excusamus: damnat 
-          <lb ed="#P" n="3"/>Esaias paulo infra: his verbis: <quote source="http://scta.info/resource/is2_4@8-29">conflabunt 
+          <lb ed="#P" n="3"/>Esaias paulo infra: his verbis: <quote xml:id="lca8s8-d1e658-Qd1e246" source="http://scta.info/resource/is2_4@8-29">conflabunt 
           <lb ed="#P" n="4"/>gladios suos in vomeres: et lanceas suas 
           <lb ed="#P" n="5"/>in falces: non leuabit gens contra gentem gla<lb ed="#P" break="no" n="6"/>dium 
           nec exercebuntur vltra ad proe<lb ed="#P" break="no" n="7"/>lium</quote> 
@@ -115,16 +115,16 @@
           non gladiis vel lanceis vel illato bel<lb ed="#P" break="no" n="9"/>lo 
           adducturam quenquam ad fidem: quod 
           <lb ed="#P" n="10"/>docet glosa super eisdem verbis. Christo 
-          <lb ed="#P" n="11"/>autem nato qui est <quote source="http://scta.info/resource/eph2_14@1-9">pax nostra qui foe<lb ed="#P" break="no" n="12"/>cit 
+          <lb ed="#P" n="11"/>autem nato qui est <quote xml:id="lca8s8-d1e658-Qd1e266" source="http://scta.info/resource/eph2_14@1-9">pax nostra qui foe<lb ed="#P" break="no" n="12"/>cit 
           vtrumque vnum</quote> in cuius natiuitate an<lb ed="#P" break="no" n="13"/>geli 
-          cecinerunt <quote source="http://scta.info/resource/lc2_14@1-12">gloriam in excelsis Deo, 
+          cecinerunt <quote xml:id="lca8s8-d1e658-Qd1e273" source="http://scta.info/resource/lc2_14@1-12">gloriam in excelsis Deo, 
           <lb ed="#P" n="14"/>et pax hominibus bonae voluntatis</quote>: omnia 
           <lb ed="#P" n="15"/>bella cessarunt etc. haec glosa. Et in hunc 
           <lb ed="#P" n="16"/>sermonem interpretatur glossa foedus illud: 
           <lb ed="#P" n="17"/>quod Iudas Machabaeus contraxit cum 
           <lb ed="#P" n="18"/>Romanis: inquit <ref xml:id="lca8s8-d1e658-Rd1e258">glossa 1o Machabaeorum c. 8</ref> 
           <lb ed="#P" n="19"/>ibi sic: <quote xml:id="lca8s8-d1e658-Qd1e262" source="http://scta.info/resource/gom-Imac8-d1e89@4-31">quid Iudas qui mittit legatos ad 
-          <lb ed="#P" n="20"/>Romanos <quote source="http://scta.info/resource/Imac8_17@17-22">constituere cum illis amicitiam 
+          <lb ed="#P" n="20"/>Romanos <quote xml:id="lca8s8-d1e658-Qd1e296" source="http://scta.info/resource/Imac8_17@17-22">constituere cum illis amicitiam 
           <lb ed="#P" n="21"/>et societatem</quote>: significat redemptorem nostrum 
           <lb ed="#P" n="22"/>per praedicatores suos euangelium pacis <del rend="strikethrough">sunt</del> 
           <lb ed="#P" n="23"/>gentibus offerre et conuocare eas ad fidem 
@@ -136,7 +136,7 @@
           <lb ed="#P" n="29"/>et iterum <ref xml:id="lca8s8-d1e658-Rd1e293">glosa exponens c. 12</ref> vbi narra<lb ed="#P" break="no" n="30"/>tur 
           Ionatham Iudae Machabaei fratrem 
           <lb ed="#P" n="31"/>renouasse mortuo fratre foedus ab eo ictum 
-          <lb ed="#P" n="32"/>cum Romanis inquit glossa: <quote xml:id="lca8s8-d1e658-Qd1e301" source="http://scta.info/resource/gom-Imac12-d1e89@4-132">Quod <quote source="http://scta.info/resource/Imac12_1 http://scta.info/resource/Imac12_2">mittit Io<pb ed="#P" n="205-v"/><lb ed="#P" break="no" n="1"/>nathas 
+          <lb ed="#P" n="32"/>cum Romanis inquit glossa: <quote xml:id="lca8s8-d1e658-Qd1e301" source="http://scta.info/resource/gom-Imac12-d1e89@4-132">Quod <quote xml:id="lca8s8-d1e658-Qd1e337" source="http://scta.info/resource/Imac12_1 http://scta.info/resource/Imac12_2">mittit Io<pb ed="#P" n="205-v"/><lb ed="#P" break="no" n="1"/>nathas 
           legatos ad Romanos et ad Spartia<lb ed="#P" break="no" n="2"/>tas 
           et ad alia loca</quote>: ut renouet pacem cum 
           <lb ed="#P" n="3"/>eis quam frater suus Iudas prior cum il<lb ed="#P" break="no" n="4"/>lis 
@@ -148,7 +148,7 @@
           <lb ed="#P" n="9"/>Dei qui venit in terram ut pacificaret in 
           <lb ed="#P" n="10"/>carne sua coelestia atque terrestria: statim 
           <lb ed="#P" n="11"/>in exortu natiuitatis suae voluit ab ange<lb ed="#P" break="no" n="12"/>lis 
-          decantari <quote source="http://scta.info/resource/lc2_14@1-12">gloria in excelsis Deo et in 
+          decantari <quote xml:id="lca8s8-d1e658-Qd1e367" source="http://scta.info/resource/lc2_14@1-12">gloria in excelsis Deo et in 
           <lb ed="#P" n="13"/>terra pax hominibus bonae voluntatis</quote>. Quam 
           <lb ed="#P" n="14"/>vtique pacem mediator dei et hominum Iam 
           <lb ed="#P" n="15"/>homo factus suis discipulis commendauit 
@@ -173,7 +173,7 @@
           <lb ed="#P" n="28"/>autore Hieronymo super c. ultimo matthei. 
           <lb ed="#P" n="29"/>Hae autem tres virtutes sunt virtutes animi 
           <lb ed="#P" n="30"/>in quo Deus regnat iuxta illud Lucae c. 17 
-          <lb ed="#P" n="31"/><quote source="http://scta.info/resource/lc17_21@10-14">Regnum Dei intra vos est</quote>. animus autem 
+          <lb ed="#P" n="31"/><quote xml:id="lca8s8-d1e658-Qd1e422" source="http://scta.info/resource/lc17_21@10-14">Regnum Dei intra vos est</quote>. animus autem 
           <lb ed="#P" n="32"/>humanus cogi non potest vt premonstratum 
           <pb ed="#P" n="206-r"/>
           <lb ed="#P" n="1"/>est. Ergo ut christus vere regnet in ani<lb ed="#P" break="no" n="2"/>mis 

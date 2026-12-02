@@ -155,7 +155,7 @@
           <lb ed="#P" n="5"/>haec quidem omnia ut liberemus nonnullos 
           <lb ed="#P" n="6"/>paucos Innocentes. An placeb<subst><del rend="strikethrough">te</del><add place="above-line">unt</add></subst> oculis di<lb ed="#P" break="no" n="7"/>uinae 
           pietatis: haec nostra sacrificia? Re<lb ed="#P" break="no" n="8"/>uera 
-          usque adeo placeb<subst><del rend="strikethrough">st</del><add place="above-line">unt</add></subst> quasi eius <quote source="http://scta.info/resource/sir34_24@7-13">qui vic<lb ed="#P" break="no" n="9"/>timat 
+          usque adeo placeb<subst><del rend="strikethrough">st</del><add place="above-line">unt</add></subst> quasi eius <quote xml:id="lca8s8-d1e539-Qd1e400" source="http://scta.info/resource/sir34_24@7-13">qui vic<lb ed="#P" break="no" n="9"/>timat 
           filium in conspectu patris</quote> Ecclesiastici 
           <lb ed="#P" n="10"/>34, Quis nisi plane sit vel impius 
           <lb ed="#P" n="11"/>vel stultus remedium admittat grauius 
@@ -244,7 +244,7 @@
         </p>
         <p xml:id="lca8s8-d1e539-d1e648">
           Probatur etiam exemplo et verbo 
-          <lb ed="#P" n="25"/>seruatoris nostri Ioanis 10 <quote source="http://scta.info/resource/io10_11@5-11">bonus inquit
+          <lb ed="#P" n="25"/>seruatoris nostri Ioanis 10 <quote xml:id="lca8s8-d1e539-Qd1e658" source="http://scta.info/resource/io10_11@5-11">bonus inquit
           <lb ed="#P" n="26"/>pastor animam suam ponit pro ouibus 
           <lb ed="#P" n="27"/>suis</quote>. De hac materia tractat Bartholus. Et 
           <lb ed="#P" n="28"/>doctores in l. 1, ff Soluto matrimonio. Felinus 
@@ -280,7 +280,7 @@
           Preterea dignior est causa domi<lb ed="#P" break="no" n="28"/>ni 
           quam serui et anima <del rend="strikethrough">rebus</del> omnibus 
           <lb ed="#P" n="29"/>corporalibus preferenda est iuxta illud 
-          <lb ed="#P" n="30"/>Matthei 16. <quote source="http://scta.info/resource/mt16_26@1-13">Quid enim prodest homini
+          <lb ed="#P" n="30"/>Matthei 16. <quote xml:id="lca8s8-d1e539-Qd1e766" source="http://scta.info/resource/mt16_26@1-13">Quid enim prodest homini
           <pb ed="#P" n="171-r"/>
           <lb ed="#P" n="1"/>si uniuersum mundum lucretur animae 
           <lb ed="#P" n="2"/>vero suae detrimentum patiatur</quote>. Et in <ref xml:id="lca8s8-d1e539-Rd1e758">c. 
@@ -308,13 +308,13 @@
           veritatem suscipient si bello exas<lb ed="#P" break="no" n="22"/>perentur. Rursus publicae utilitatis est 
           <lb ed="#P" n="23"/>tot animas non perire: et fratrum nos<lb ed="#P" break="no" n="24"/>trorum
           Deum ignorantium bona non 
-          <lb ed="#P" n="25"/>diripi Iuxta illud Deuteronomii 22: <quote source="http://scta.info/resource/deut22_1@1-14 http://scta.info/resource/deut22_2@1-10 http://scta.info/resource/deut22_3@1-15 http://scta.info/resource/deut22_3@19-22">non vi<lb ed="#P" break="no" n="26"/>debis
+          <lb ed="#P" n="25"/>diripi Iuxta illud Deuteronomii 22: <quote xml:id="lca8s8-d1e539-Qd1e839" source="http://scta.info/resource/deut22_1@1-14 http://scta.info/resource/deut22_2@1-10 http://scta.info/resource/deut22_3@1-15 http://scta.info/resource/deut22_3@19-22">non vi<lb ed="#P" break="no" n="26"/>debis
           bouem aut ouem fratris tui erran<lb ed="#P" break="no" n="27"/>tem 
           et preteribis: sed reduces fratri tuo: etiam<lb ed="#P" break="no" n="28"/>si 
           non sit propinquus frater tuus nec nosti 
           <lb ed="#P" n="29"/>eum. Similiter facies de asino, de vestimen<lb ed="#P" break="no" n="30"/>to, 
           de omni re fratris tui, quae perierit: nec 
-          <lb ed="#P" n="31"/>negligas quasi alienam</quote>. Et Exodi 23. <quote source="http://scta.info/resource/ex23_4@1-11">Si
+          <lb ed="#P" n="31"/>negligas quasi alienam</quote>. Et Exodi 23. <quote xml:id="lca8s8-d1e539-Qd1e855" source="http://scta.info/resource/ex23_4@1-11">Si
           <lb ed="#P" n="32"/>occurreris boui inimici tui aut asino erran<lb ed="#P" break="no" n="33"/>ti 
           reduc ad eum</quote> etc. De hoc sanctus Thomas in 
           <pb ed="#P" n="171-v"/>

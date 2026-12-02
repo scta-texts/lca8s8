@@ -476,8 +476,8 @@
           <lb ed="#P" n="30"/>sed cadauera mortuorum vel delinquenti<lb ed="#P" break="no" n="31"/>um 
           tunc certe nihil fit contra legem na<lb ed="#P" break="no" n="32"/>turae 
           nec committitur <!-- modern edition has "propter" here with no note, but it is not in ms --> peccatum. Huiusmo<pb ed="#P" n="151-r"/><lb ed="#P" n="1"/>di 
-          casum narrat <ref>Augustinus de ciuitate Dei 
-          <lb ed="#P" n="2"/>libro 22 c. 20</ref> <quote source="http://scta.info/resource/adcd-l22-d1e3751@29-52">Si enim quispiam confectus 
+          casum narrat <ref xml:id="lca8s8-d1e473-Rd1e1091">Augustinus de ciuitate Dei 
+          <lb ed="#P" n="2"/>libro 22 c. 20</ref> <quote xml:id="lca8s8-d1e473-Qd1e1096" source="http://scta.info/resource/adcd-l22-d1e3751@29-52">Si enim quispiam confectus 
           <lb ed="#P" n="3"/>fame atque compulsus uescitur cadaueribus 
           <lb ed="#P" n="4"/>hominum: quod malum aliquotiens accidisse 
           <lb ed="#P" n="5"/>et vetus testatur hystoria: et nostrorum tempo<lb ed="#P" break="no" n="6"/>rum 

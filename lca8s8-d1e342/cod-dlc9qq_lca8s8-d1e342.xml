@@ -103,13 +103,13 @@
           de Anchona</name> quod Deus non consti<lb ed="#P" break="no" n="18"/>tuit
           solum papam obseruatorem legis na<lb ed="#P" break="no" n="19"/>turae
           sed reges principes et iudices etiam
-          <lb ed="#P" n="20"/>paganos iuxta illud <ref xml:id="lca8s8-d1e342-Rd1e221"><expan><abbr>Ecclesiast</abbr><ex>ici</ex></expan> 17</ref>. <ref xml:id="lca8s8-d1e342-Rd1e228">in vnam<lb ed="#P" break="no" n="21"/>quamque
-          gentem posuit rectorem</ref>. Et <ref xml:id="lca8s8-d1e342-Rd1e233"><expan><abbr>prouer</abbr><ex>biorum</ex></expan>
-          <lb ed="#P" n="22"/>8</ref> <ref xml:id="lca8s8-d1e342-Rd1e241">per me reges regnant, et legum condito<lb ed="#P" break="no" n="23"/>res
+          <lb ed="#P" n="20"/>paganos iuxta illud <ref xml:id="lca8s8-d1e342-Rd1e221"><expan><abbr>Ecclesiast</abbr><ex>ici</ex></expan> 17</ref>. <quote xml:id="lca8s8-d1e342-Rd1e228" source="http://scta.info/resource/sir17_14@1-5">in vnam<lb ed="#P" break="no" n="21"/>quamque
+          gentem posuit rectorem</quote>. Et <ref xml:id="lca8s8-d1e342-Rd1e233"><expan><abbr>prouer</abbr><ex>biorum</ex></expan>
+          <lb ed="#P" n="22"/>8</ref> <quote xml:id="lca8s8-d1e342-Rd1e241" source="http://scta.info/resource/prov8_15@1-9 http://scta.info/resource/prov8_16@1-8">per me reges regnant, et legum condito<lb ed="#P" break="no" n="23"/>res
           iusta decernunt: per me principes imper<lb ed="#P" break="no" n="24"/>ant:
-          et potentes decernunt iustitiam</ref>. Et
-          <lb ed="#P" n="25"/>ad Roma. <choice><sic>17</sic><corr>13</corr></choice>. <quote xml:id="lca8s8-d1e342-Qd1e254">Non est potestas nisi a deo</quote>.
-          <lb ed="#P" n="26"/><quote xml:id="lca8s8-d1e342-Qd1e258">Ministri enim dei sunt in hoc ipsum serui<lb ed="#P" break="no" n="27"/>entes</quote>.
+          et potentes decernunt iustitiam</quote>. Et
+          <lb ed="#P" n="25"/>ad Roma. <choice><sic>17</sic><corr>13</corr></choice>. <quote xml:id="lca8s8-d1e342-Qd1e254" source="http://scta.info/resource/rom13_1@7-13">Non est potestas nisi a deo</quote>.
+          <lb ed="#P" n="26"/><quote xml:id="lca8s8-d1e342-Qd1e258" source="http://scta.info/resource/rom13_6@6-13">Ministri enim dei sunt in hoc ipsum serui<lb ed="#P" break="no" n="27"/>entes</quote>.
         </p>
         <p xml:id="lca8s8-d1e342-d1e264">
           Loquitur ibi <name xml:id="lca8s8-d1e342-Nd1e266">Paulus</name> de paganis prin<lb ed="#P" break="no" n="28"/>cipibus:
@@ -171,8 +171,8 @@
         </p>
         <p xml:id="lca8s8-d1e342-d1e420">
           <lb ed="#P" n="7"/>¶ Primo quoniam neque ad papam: neque
-          <lb ed="#P" n="8"/>ad ecclesiam pertinet iudicare eos, qui fo<lb ed="#P" break="no" n="9"/>ris
-            sunt scilicet paganos <ref xml:id="lca8s8-d1e342-Rd1e428">1 ad Corinthios 5</ref>.
+          <lb ed="#P" n="8"/>ad ecclesiam pertinet <quote source="http://scta.info/resource/Icor5_12@4-9 http://scta.info/resource/Icor5_13@2-5">iudicare eos, qui fo<lb ed="#P" break="no" n="9"/>ris
+            sunt</quote> scilicet paganos <ref xml:id="lca8s8-d1e342-Rd1e428">1 ad Corinthios 5</ref>.
         </p>
         <p xml:id="lca8s8-d1e342-d1e431">
           <lb ed="#P" n="10"/>¶ Secundo quoniam supponimus paganos
@@ -188,7 +188,7 @@
           princeps Deum habet vltorem et alienus
           <lb ed="#P" n="18"/>seruus est subditus (scilicet) Deo soli quem
           <lb ed="#P" n="19"/>iudicem seuerissimum experientur iuxta
-          <lb ed="#P" n="20"/>illud <ref xml:id="lca8s8-d1e342-Rd1e462">Sapien. 6</ref>. <quote xml:id="lca8s8-d1e342-Qd1e464">Iudicium durissimum
+          <lb ed="#P" n="20"/>illud <ref xml:id="lca8s8-d1e342-Rd1e462">Sapien. 6</ref>. <quote xml:id="lca8s8-d1e342-Qd1e464" source="http://scta.info/resource/sap6_6@7-13 http://scta.info/resource/sap6_7@5-9 http://scta.info/resource/sap6_10@1-14">Iudicium durissimum
           <lb ed="#P" n="21"/>his qui presunt fiet: potentes potenter
           <lb ed="#P" n="22"/>tormenta patientur. Ad vos ergo reges
           <lb ed="#P" n="23"/>sunt hi sermones mei vt discatis sapien<lb ed="#P" break="no" n="24"/>tiam
@@ -219,7 +219,7 @@
           <lb ed="#P" n="11"/>quatenus illorum crimina nocent vtili<lb ed="#P" break="no" n="12"/>tati
           christianae religionis, ut docet <ref xml:id="lca8s8-d1e342-Rd1e534">glosa
           <lb ed="#P" n="13"/>in c. post miserabilem, in verbo denega<lb ed="#P" break="no" n="14"/>ri.
-          de vsuris</ref>. Vbi illa verba <name xml:id="lca8s8-d1e342-Nd1e541">Pauli</name> <quote xml:id="lca8s8-d1e342-Qd1e543">quid
+          de vsuris</ref>. Vbi illa verba <name xml:id="lca8s8-d1e342-Nd1e541">Pauli</name> <quote xml:id="lca8s8-d1e342-Qd1e543" source="http://scta.info/resource/Icor5_12@1-9">quid
           <lb ed="#P" n="15"/>mihi iudicare de his qui foris sunt</quote> in<lb ed="#P" break="no" n="16"/>terpretatur
           glosa. <quote xml:id="lca8s8-d1e342-Qd1e551">quatenus deum offen<lb ed="#P" break="no" n="17"/>dunt</quote>:
           si tamen homines offenderent aut

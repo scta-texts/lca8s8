@@ -159,7 +159,7 @@
           succedunt ex bello. Quisnam est qui ita
           <lb ed="#P" n="20"/>vellet sibi predicari Euangelium? Nonne gene<lb ed="#P" break="no" n="21"/>raliter 
           ad omnes homines pertinet negatiuum
-          <lb ed="#P" n="22"/>illud preceptum: <quote xml:id="lca8s8-d1e52-Qd1e344">quod ab alio <del rend="erasure" hand="B">oderis</del> fieri tibi non vis</quote>,
+          <lb ed="#P" n="22"/>illud preceptum: <quote xml:id="lca8s8-d1e52-Qd1e344" source="http://scta.info/resource/tob4_16@1-6">quod ab alio <del rend="erasure" hand="B">oderis</del> fieri tibi non vis</quote>,
           <lb ed="#P" n="23"/>vide tu ne alteri facias? Ac rursus illud afir<lb ed="#P" break="no" n="24"/>matiuum
           <quote xml:id="lca8s8-d1e52-Qd1e354" source="http://scta.info/resource/mt7_12@1-12">omnia quaecumque vultis ut faciant
             <lb ed="#P" n="25"/>vobis homines et vos facite illis.</quote> Hoc quiuis
@@ -264,7 +264,7 @@
           tyranus saeuus et ferox congredi proe<lb ed="#P" break="no" n="20"/>lio 
           vellet cum <name xml:id="lca8s8-d1e52-Nd1e592">Iuda Machabaeo</name> ad lamariam die
           <lb ed="#P" n="21"/>Sabbati: Judaei quidam qui apud illum erant di<lb ed="#P" break="no" n="22"/>xerunt 
-          illi: ne ita ferociter ac barbare feceris hoc
+          illi: <quote source="http://scta.info/resource/IImac15_2@9-14">ne ita ferociter ac barbare feceris</quote> hoc
           <lb ed="#P" n="23"/>est sacue et inhumane et in hoc sensu et greci, et
           <lb ed="#P" n="24"/>latini, et quicumque vel maxime politice viuentes
           <lb ed="#P" n="25"/>appellari possunt barbari: si morum feritate acce<lb ed="#P" break="no" n="26"/>dant 

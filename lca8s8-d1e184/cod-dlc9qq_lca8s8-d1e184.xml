@@ -63,10 +63,10 @@
           <lb ed="#P" n="26"/>est seruus nec liber: non est masculus nec foe<lb ed="#P" break="no" n="27"/>mina:
             omnes enim sunt in christo</quote> et <ref xml:id="lca8s8-d1e184-Rd1e132" corresp="#lca8s8-d1e184-Qd1e139">ad Ro<lb ed="#P" break="no" n="28"/>manos
           1</ref> fatetur sese omnibus teneri predicare 
-          <lb ed="#P" n="29"/>Euangelium: <quote xml:id="lca8s8-d1e184-Qd1e139" source="http://scta.info/resource/rom1_14@1-8">Grecis ac barbaris sapientibus 
+          <lb ed="#P" n="29"/>Euangelium: <quote xml:id="lca8s8-d1e184-Qd1e139" source="http://scta.info/resource/rom1_14@1-8 http://scta.info/resource/rom1_15@2-12">Grecis ac barbaris sapientibus 
           <lb ed="#P" n="30"/>et insipientibus debitor sum: eta quod in me pro<pb ed="#P" n="59-r"/><lb ed="#P" break="no" n="1"/>mptum
           est et vobis qui Romae estis euangeli<lb ed="#P" break="no" n="2"/>zare</quote>.
-          Rursus <name xml:id="lca8s8-d1e184-Nd1e149">beatus Petrus</name> <ref xml:id="lca8s8-d1e184-Rd1e152">Actuum 10</ref>. <quote xml:id="lca8s8-d1e184-Qd1e154">aperi<lb ed="#P" break="no" n="3"/>ens
+          Rursus <name xml:id="lca8s8-d1e184-Nd1e149">beatus Petrus</name> <ref xml:id="lca8s8-d1e184-Rd1e152">Actuum 10</ref>. <quote xml:id="lca8s8-d1e184-Qd1e154" source="http://scta.info/resource/act10_34@1-14 http://scta.info/resource/act10_35@1-13">aperi<lb ed="#P" break="no" n="3"/>ens
           petrus os suum dixit. in veritate comperi: 
           <lb ed="#P" n="4"/>quoniam non est personarum acceptor Deus: sed in om<lb ed="#P" break="no" n="5"/>ni
           gente qu<subst hand="B"><del rend="strikethrough">ae</del><add place="above-line">i</add></subst> timet deum, et operatur justitiam:
@@ -93,8 +93,8 @@
           gratiam dei: et omnibus missum fuis<lb ed="#P" break="no" n="24"/>se
           et mittendum euangelij nuncium: alijs qui<lb ed="#P" break="no" n="25"/>dem
           serius, alijs citius quoniam firmissime (inquit) 
-          <lb ed="#P" n="26"/><quote xml:id="lca8s8-d1e184-Qd1e228">est profitendum deum velle omnes homines 
-          <lb ed="#P" n="27"/>saluos fieri et ad cognitionem veritatis veni<lb ed="#P" break="no" n="28"/>re.</quote> 
+          <lb ed="#P" n="26"/><quote xml:id="lca8s8-d1e184-Qd1e228">est profitendum deum velle <quote source="http://scta.info/resource/Itim2_4@2-11">omnes homines 
+          <lb ed="#P" n="27"/>saluos fieri et ad cognitionem veritatis veni<lb ed="#P" break="no" n="28"/>re</quote>.</quote> 
           Haec ille.
         </p>
         <p xml:id="lca8s8-d1e184-d1e236">
@@ -113,7 +113,7 @@
         </p>
         <p xml:id="lca8s8-d1e184-d1e271">
           ¶ Ter<lb ed="#P" break="no" n="8"/>tio
-          ex illis verbis christi scilicet <quote xml:id="lca8s8-d1e184-Qd1e275">quoniam sic scri<lb ed="#P" break="no" n="9"/>ptum
+          ex illis verbis christi scilicet <quote xml:id="lca8s8-d1e184-Qd1e275" source="http://scta.info/resource/lc24_46@4-7">quoniam sic scri<lb ed="#P" break="no" n="9"/>ptum
           est</quote>. notare debemus: quod quemadmodum 
           <lb ed="#P" n="10"/>eodem modo <del rend="strikethrough" hand="B">et forma</del> euangelium est anun<lb ed="#P" break="no" n="11"/>tiandum
           tum grecis quam latinis. Scithis, bar<lb ed="#P" break="no" n="12"/>baris
@@ -177,13 +177,13 @@
           ostensum diuinitus est linteum: 
           <lb ed="#P" n="28"/>in quo omnia serpentum et auium immun<lb ed="#P" break="no" n="29"/>da
           et horrenda genera continebantur, cumque 
-          <lb ed="#P" n="30"/>ei dictum esset <quote xml:id="lca8s8-d1e184-Qd1e419">Petre occide et manduca</quote>, et 
+          <lb ed="#P" n="30"/>ei dictum esset <quote xml:id="lca8s8-d1e184-Qd1e419" source="http://scta.info/resource/act10_13@7-12">Petre occide et manduca</quote>, et 
           <pb ed="#P" n="60-v"/>
-          <lb ed="#P" n="1"/>ipse responderit: <quote xml:id="lca8s8-d1e184-Qd1e426">domine nihil immundum unquam 
-            <lb ed="#P" n="2"/>manducaui</quote>, dictum est ei: <quote xml:id="lca8s8-d1e184-Qd1e431">noli vocare immundum 
+          <lb ed="#P" n="1"/>ipse responderit: <quote xml:id="lca8s8-d1e184-Qd1e426" source="http://scta.info/resource/act10_14@5-12">domine nihil immundum unquam 
+            <lb ed="#P" n="2"/>manducaui</quote>, dictum est ei: <quote xml:id="lca8s8-d1e184-Qd1e431" source="http://scta.info/resource/act10_15@7-13">noli vocare immundum 
               <lb ed="#P" n="3"/>quod deus mundauit</quote>. Quare intelligens nul<lb ed="#P" break="no" n="4"/>lum
           quantumuis peccatorem reijci a gratia diuina 
-          <lb ed="#P" n="5"/>debere: dixit: <quote xml:id="lca8s8-d1e184-Qd1e441">nunc in veritate comperi quoniam non 
+          <lb ed="#P" n="5"/>debere: dixit: <quote xml:id="lca8s8-d1e184-Qd1e441" source="http://scta.info/resource/act10_34@6-14 http://scta.info/resource/act10_35@1-13 http://scta.info/resource/act10_36@1-9">nunc in veritate comperi quoniam non 
             <lb ed="#P" n="6"/>est personarum acceptor deus: sed in omni gente 
             <lb ed="#P" n="7"/>qui timet eum, et operatur justitiam acceptus 
             <lb ed="#P" n="8"/>est illi. Verbum misit deus filijs israel anun<lb ed="#P" break="no" n="9"/>cians
@@ -193,12 +193,12 @@
           Et <ref xml:id="lca8s8-d1e184-Rd1e455">Hieroni<lb ed="#P" break="no" n="10"/>mus
             in Epistola ad <del rend="strikethrough">Je??n</del> Augusti: quae est 
             <lb ed="#P" n="11"/>170</ref>. Loquens de hac petri visione inquit: <quote xml:id="lca8s8-d1e184-Qd1e465">vox 
-              <lb ed="#P" n="12"/>facta est ad petrum: surge, petre, occide et man<lb ed="#P" break="no" n="13"/>duca
+              <lb ed="#P" n="12"/>facta est ad petrum: <quote source="http://scta.info/resource/act10_13@7-12">surge, petre, occide et man<lb ed="#P" break="no" n="13"/>duca</quote>
               et caetera. quo dicto ostenditur nullum ho<lb ed="#P" break="no" n="14"/>minem
               secundum naturam esse pollutum: sed 
               <lb ed="#P" n="15"/>equaliter omnes ad christi Euangelium pro<lb ed="#P" break="no" n="16"/>uocari.
-              Quia vox ad Petrum: quae deus mun<lb ed="#P" break="no" n="17"/>dauit,
-              tu ne commune, id est, immundum, dixeris</quote>. 
+              Quia vox ad Petrum: <quote source="http://scta.info/resource/act11_9@7-13">quae deus mun<lb ed="#P" break="no" n="17"/>dauit,
+              tu ne commune, id est, immundum, dixeris</quote></quote>. 
           <lb ed="#P" n="18"/>Haec Hieronimus.
         </p>
         <p xml:id="lca8s8-d1e184-d1e482">
@@ -264,7 +264,7 @@
           <pb ed="#P" n="61-v"/>
           <lb ed="#P" n="1"/>contra naturam: aut rapiat aliena. <ref xml:id="lca8s8-d1e184-Rd1e640">Citat Al<lb ed="#P" break="no" n="2"/>maynus
             Paulum</ref> qui cum retulisset idolatras,
-          <lb ed="#P" n="3"/>ebrios maledicos et fures subiecit:<quote xml:id="lca8s8-d1e184-Qd1e647">quid mihi 
+          <lb ed="#P" n="3"/>ebrios maledicos et fures subiecit:<quote xml:id="lca8s8-d1e184-Qd1e647" source="http://scta.info/resource/Icor5_12@1-9">quid mihi 
             <lb ed="#P" n="4"/>judicare de his qui foris sunt?</quote> 
         </p>
         <p xml:id="lca8s8-d1e184-d1e653">

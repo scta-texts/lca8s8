@@ -116,7 +116,7 @@
           secundum <ref xml:id="lca8s8-d1e421-Rd1e233"><name xml:id="lca8s8-d1e421-Nd1e234">Philosophum</name> 5 <title>Ethicorum</title></ref> presertim quia
           <lb ed="#P" n="4"/>homines, quantumuis sint justi moritu<lb ed="#P" break="no" n="5"/>ri
           tamen sunt et debitores mortis. <ref xml:id="lca8s8-d1e421-Rd1e243">Ad he<lb ed="#P" break="no" n="6"/>bre.
-          9</ref>. <quote xml:id="lca8s8-d1e421-Qd1e248">Statutum est hominibus semel
+          9</ref>. <quote xml:id="lca8s8-d1e421-Qd1e248" source="http://scta.info/resource/hebr9_27@3-7">Statutum est hominibus semel
           <lb ed="#P" n="7"/>mori</quote>. Inter homines autem seruanda est
           <lb ed="#P" n="8"/>justitia politica: id est aequalitas justitiae:
           <lb ed="#P" n="9"/>ideo judices non habent homines adeo
@@ -129,14 +129,14 @@
           <lb ed="#P" n="14"/>¶ Tertio respondeo quod quantumuis homo
           <lb ed="#P" n="15"/>innocens et inculpatissimus sit apud ho<lb ed="#P" break="no" n="16"/>mines:
           apud Deum reus est ratione pec<lb ed="#P" break="no" n="17"/>cati
-          originis juxta illud <ref xml:id="lca8s8-d1e421-Rd1e277">Exodi. 34</ref>. Nul<lb ed="#P" break="no" n="18"/>lus
-          apud te per se innocens est, id est, nullus
+          originis juxta illud <ref xml:id="lca8s8-d1e421-Rd1e277">Exodi. 34</ref>. <quote source="http://scta.info/resource/ex34_7@13-19">Nul<lb ed="#P" break="no" n="18"/>lus
+          apud te per se innocens est</quote>, id est, nullus
           <lb ed="#P" n="19"/>est, qui non sit obligatus per proprium: vel
           <lb ed="#P" n="20"/>alienum peccatum tibi. Ideo Deus juste
           <lb ed="#P" n="21"/>occidit vel occidi jubet quem vult et quando
           <lb ed="#P" n="22"/>vult. Quemadmodum <ref xml:id="lca8s8-d1e421-Rd1e290">Genesis 22</ref>. jussit
           <lb ed="#P" n="23"/><name xml:id="lca8s8-d1e421-Nd1e294">Abraham</name> sacrificare filium suum <name xml:id="lca8s8-d1e421-Nd1e296">Isaac</name>.
-          <lb ed="#P" n="24"/>Et <quote xml:id="lca8s8-d1e421-Qd1e300">visitat peccata parentum in filios vsque
+          <lb ed="#P" n="24"/>Et <quote xml:id="lca8s8-d1e421-Qd1e300" source="http://scta.info/resource/ex34_7@20-32">visitat peccata parentum in filios vsque
           <lb ed="#P" n="25"/>ad 3m. et 4m. generationem</quote>: punitque pec<lb ed="#P" break="no" n="26"/>cata
           e contra filiorum super patres vt le<lb ed="#P" break="no" n="27"/>gimus
           <ref xml:id="lca8s8-d1e421-Rd1e310">Exodi. 34</ref>.
@@ -239,10 +239,10 @@
           Hinc ju<lb ed="#P" break="no" n="7"/>dicibus
           humanis apposita est lex nullo
           <lb ed="#P" n="8"/>modo transgredienda: Insontem et justum
-          <lb ed="#P" n="9"/><quote xml:id="lca8s8-d1e421-Qd1e586">non occides et illa non occidentur patres
+          <lb ed="#P" n="9"/><quote xml:id="lca8s8-d1e421-Qd1e586" source="http://scta.info/resource/ex23_7@6-7 http://scta.info/resource/deut24_16@1-5">non occides et illa non occidentur patres
           <lb ed="#P" n="10"/>pro filijs<!--See above 28b, n. 21 (Ex 23:7); 24 (Dt 24:16)--></quote> et caetera. Sic <ref xml:id="lca8s8-d1e421-Rd1e592"><name xml:id="lca8s8-d1e421-Nd1e593">Augustinus</name> .q. 8. su<lb ed="#P" break="no" n="11"/>per
           josue</ref> inquit <quote xml:id="lca8s8-d1e421-Qd1e598">homini preceptum cur<lb ed="#P" break="no" n="12"/>rere
-          non occidetur filius pro patre Deut.
+          <quote source="http://scta.info/resource/deut24_16@6-9">non occidetur filius pro patre</quote> Deut.
           <lb ed="#P" n="13"/>24. Sed longe secretio re justitia judi<lb ed="#P" break="no" n="14"/>cat
           Deus qui potens est etiam post mor<lb ed="#P" break="no" n="15"/>tem
           (quod homo non potest) liberare vel

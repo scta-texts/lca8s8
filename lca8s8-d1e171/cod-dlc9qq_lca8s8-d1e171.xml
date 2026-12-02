@@ -57,8 +57,8 @@
         <p xml:id="lca8s8-d1e171-d1e104">
           <lb ed="#P" n="9"/>¶ Octauo Ecclesiam non posse punire ido<lb ed="#P" break="no" n="10"/>latras:
           probatur ex Augustino super psalmum 
-          <lb ed="#P" n="11"/>145um vbi exponens illud facit dominus ju<lb ed="#P" break="no" n="12"/>dicium
-          omnibus injuriam patientibus in<lb ed="#P" break="no" n="13"/>quit:
+          <lb ed="#P" n="11"/>145um vbi exponens illud <quote source="http://scta.info/resource/ps145_7@6-9">facit dominus ju<lb ed="#P" break="no" n="12"/>dicium
+          omnibus injuriam patientibus</quote> in<lb ed="#P" break="no" n="13"/>quit:
           ab his qui non sunt sui juris (scilicet) 
           <lb ed="#P" n="14"/>ecclesiae, in quos nequit disciplina exerceri quamquam 
           <lb ed="#P" n="15"/>ego minime reperio ibi haec verba. Sed quia 
@@ -89,8 +89,8 @@
           <lb ed="#P" n="7"/>et legitur in <ref xml:id="lca8s8-d1e171-Rd1e203" target="http://scta.info/resource/gd-p2c2q1-d1e407">c. Non ne 1. q. 1.</ref> ubi inquit: 
           <lb ed="#P" n="8"/><quote xml:id="lca8s8-d1e171-Qd1e207">non ne Sodomitae Ethnici evant, id est, gentiles 
           <lb ed="#P" n="9"/>peiores Ergo Judaei quibus dominus dicit
-          <lb ed="#P" n="10"/>tolerabilius erit Sodomis in die judicij quam 
-          <lb ed="#P" n="11"/>vobis, et quibus propheta dicit: Justifica<add rend="above-line">s</add>tis
+          <lb ed="#P" n="10"/><quote source="http://scta.info/resource/mt10_15">tolerabilius erit Sodomis in die judicij quam 
+          <lb ed="#P" n="11"/>vobis</quote>, et quibus propheta dicit: Justifica<add rend="above-line">s</add>tis
           <lb ed="#P" n="12"/>Sodomam, id est, comparatione vestra justa fa<lb ed="#P" break="no" n="13"/>cta
           est</quote>: Ex infra: <quote xml:id="lca8s8-d1e171-Qd1e224">Nam et ipsi gentiles si quid 
           <lb ed="#P" n="14"/>diuinum et rectum in doctrinis suis babere 
@@ -191,10 +191,10 @@
           qui penitentiam et remissionem erant 
           <pb ed="#P" n="56-r"/>
           <lb ed="#P" n="1"/>predicaturi in omnes gentes: inciperent 
-          <lb ed="#P" n="2"/>ab hierosolymis. Non solum quia illis cre<lb ed="#P" break="no" n="3"/>dita
-          sunt eloquia dei: et quia eorum est ade<lb ed="#P" break="no" n="4"/>ptio
+          <lb ed="#P" n="2"/>ab hierosolymis. Non solum quia illis <quote source="http://scta.info/resource/rom3_2@8-12">cre<lb ed="#P" break="no" n="3"/>dita
+          sunt eloquia dei</quote>: et quia eorum est <quote source="http://scta.info/resource/rom9_4@4-13">ade<lb ed="#P" break="no" n="4"/>ptio
           filiorum et gloria, et testamenta, et le<lb ed="#P" break="no" n="5"/>gis
-          latio: sed ideo etiam vt gentes varijs 
+          latio</quote>: sed ideo etiam vt gentes varijs 
           <lb ed="#P" n="6"/>erroribus et facinoribus implicite hoc ma<lb ed="#P" break="no" n="7"/>xime
           judicio diuinae pietatis ad spem 
           <lb ed="#P" n="8"/>veniae prouocentur: quod eis qui filium dei cru<lb ed="#P" break="no" n="9"/>cifixerunt

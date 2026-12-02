@@ -80,7 +80,7 @@
           neque quod quilibet tenetur naturali lege
           <lb ed="#P" n="17"/>liberare eos, qui opprimuntur et ducuntur
           <lb ed="#P" n="18"/>ad mortem <del rend="strikethrough" hand="B">a qua etiam obligatione</del> injus<lb ed="#P" break="no" n="19"/>te:
-          <ref xml:id="lca8s8-d1e408-Rd1e163">prouerbiorum 24</ref>. <quote xml:id="lca8s8-d1e408-Qd1e165">Erue eos qui ducuntur
+          <ref xml:id="lca8s8-d1e408-Rd1e163">prouerbiorum 24</ref>. <quote xml:id="lca8s8-d1e408-Qd1e165" source="http://scta.info/resource/prov24_11@1-6">Erue eos qui ducuntur
           <lb ed="#P" n="20"/>ad mortem</quote> a qua etiam obligatione eccle<lb ed="#P" break="no" n="21"/>sia
           exempta non est: sed quoniam illi inno<lb ed="#P" break="no" n="22"/>centes
           potentia pertinent ad ecclesiam; ideo
@@ -103,7 +103,7 @@
           in hoc casu jurisdictionem exercere:
           <lb ed="#P" n="5"/>non quidem vt infideles puniat vel subi<lb ed="#P" break="no" n="6"/>gat
           ratione huius criminis: nnihil enim
-          <lb ed="#P" n="7"/>ad ecclesiam <quote xml:id="lca8s8-d1e408-Qd1e220">de his qui foris sunt judica<lb ed="#P" break="no" n="8"/>re:
+          <lb ed="#P" n="7"/>ad ecclesiam <quote xml:id="lca8s8-d1e408-Qd1e220" source="http://scta.info/resource/Icor5_12@4-9 http://scta.info/resource/Icor5_13@6-7">de his qui foris sunt judica<lb ed="#P" break="no" n="8"/>re:
           sed dominus judicabit</quote>. <ref xml:id="lca8s8-d1e408-Rd1e225">1. ad Corint.
           <lb ed="#P" n="9"/>5</ref>. vt late probatam est: sed vt prouide<lb ed="#P" break="no" n="10"/>at
           quod necesarium fuerit ad impedien<lb ed="#P" break="no" n="11"/>dum
@@ -135,8 +135,8 @@
           obligatio tribuendi elemosinam
           <lb ed="#P" n="30"/>pauperi: cessat si est alius qui illam sup<lb ed="#P" break="no" n="31"/>pleat.
           Huiusmodi similitudine vtitur
-          <lb ed="#P" n="32"/>glosa super illa verba <ref xml:id="lca8s8-d1e408-Rd1e295">Ecclesias. 4º.</ref> <quote xml:id="lca8s8-d1e408-Qd1e297">libe<pb ed="#P" n="127-r"/><lb ed="#P" break="no" n="1"/>ra
-          eum qui injuriam patitur. Sicut lar<lb ed="#P" break="no" n="2"/>gitionem
+          <lb ed="#P" n="32"/>glosa super illa verba <ref xml:id="lca8s8-d1e408-Rd1e295">Ecclesias. 4º.</ref> <quote xml:id="lca8s8-d1e408-Qd1e297"><quote source="http://scta.info/resource/sir4_9@1-5">libe<pb ed="#P" n="127-r"/><lb ed="#P" break="no" n="1"/>ra
+          eum qui injuriam patitur</quote>. Sicut lar<lb ed="#P" break="no" n="2"/>gitionem
           inquit in pauperes elemosinam
           <lb ed="#P" n="3"/>esse dixerit: sic liberationem inique oppres<lb ed="#P" break="no" n="4"/>si
           misericordiam esse ostendit</quote>. Haec illa.
@@ -246,11 +246,11 @@
         </p>
         <p xml:id="lca8s8-d1e408-d1e564">
           Claudit orationem <name xml:id="lca8s8-d1e408-Nd1e566">Au<lb ed="#P" break="no" n="25"/>gustinus</name>
-            verbis <ref xml:id="lca8s8-d1e408-Rd1e571">Joanis 1</ref>. <ref xml:id="lca8s8-d1e408-Rd1e573">Joan. 3</ref>: <quote xml:id="lca8s8-d1e408-Qd1e575">Non
+            verbis <ref xml:id="lca8s8-d1e408-Rd1e571">Joanis 1</ref>. <ref xml:id="lca8s8-d1e408-Rd1e573">Joan. 3</ref>: <quote xml:id="lca8s8-d1e408-Qd1e575"><quote source="http://scta.info/resource/Iio3_12@1-24">Non
           <lb ed="#P" n="26"/>sicut Cayn qui ex maligno erat, et occi<lb ed="#P" break="no" n="27"/>dit
           fratrem suum, et cuius rei gratia oc<lb ed="#P" break="no" n="28"/>cidit
           eum: quia opera illius maligna fue<lb ed="#P" break="no" n="29"/>runt:
-          fratris autem eius justa. Datur in<lb ed="#P" break="no" n="30"/>telligi
+          fratris autem eius justa</quote>. Datur in<lb ed="#P" break="no" n="30"/>telligi
           propterea deum non respexisse im<lb ed="#P" break="no" n="31"/>munera
           eius. Quod omnes faciunt qui
           <pb ed="#P" n="128-v"/>

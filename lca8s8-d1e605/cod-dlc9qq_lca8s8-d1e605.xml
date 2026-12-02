@@ -71,7 +71,7 @@
           hominum maxime quantum ad im<lb ed="#P" n="27"/>mutandas 
           inferiores vires Christus aliqua
           <lb ed="#P" n="28"/>miracula facit: unde Hieronimus super 
-          <lb ed="#P" n="29"/>illud Matthei 9: Surgens secutus est eum
+          <lb ed="#P" n="29"/>illud Matthei 9: <quote source="http://scta.info/resource/mt9_9@18-22">Surgens secutus est eum</quote>
           <lb ed="#P" n="30"/>(scilicet) Mattheus dicit: fulgor ipse et 
           <lb ed="#P" n="31"/>maiestas deitatis occultae quae etiam in 
           <lb ed="#P" n="32"/>facie relucebat humana: videntes ad se 
@@ -84,7 +84,7 @@
         </p>
         <p xml:id="lca8s8-d1e605-d1e162">
           Addit sanctus Thomas ibidem: Et 
-          <lb ed="#P" n="6"/>super illud Matthei 21: <quote xml:id="lca8s8-d1e605-Qd1e166">eiiciebat omnes
+          <lb ed="#P" n="6"/>super illud Matthei 21: <quote xml:id="lca8s8-d1e605-Qd1e166" source="http://scta.info/resource/mt21_12@8-12">eiiciebat omnes
           <lb ed="#P" n="7"/>ementes et vendentes</quote> etc Dicit idem Hie<lb ed="#P" break="no" n="8"/>ronymus: 
           mihi inter omnia signa quae foe<lb ed="#P" break="no" n="9"/>cit 
           dominus: hoc videtur esse mirabilius: 
@@ -93,7 +93,7 @@
           <lb ed="#P" n="12"/>eiicere multitudinem. Igneum quiddam atque 
           <lb ed="#P" n="13"/>sidereum radiabat ex oculis eius: et dei<lb ed="#P" break="no" n="14"/>tatis 
           maiestas lucebat in facie eius. Et
-          <lb ed="#P" n="15"/>super illud Ioanis 18: <quote xml:id="lca8s8-d1e605-Qd1e188">abierunt retrorsum 
+          <lb ed="#P" n="15"/>super illud Ioanis 18: <quote xml:id="lca8s8-d1e605-Qd1e188" source="http://scta.info/resource/io18_6@7-12">abierunt retrorsum 
           <lb ed="#P" n="16"/>et ceciderunt in terram</quote> dicit Augustinus: 
           <lb ed="#P" n="17"/><quote xml:id="lca8s8-d1e605-Qd1e195">Vna vox turbam odiis ferocem armisque 
           <lb ed="#P" n="18"/>terribilem sine tello vllo percussit, repullit <pc type="virgula">/</pc> 
@@ -242,8 +242,8 @@
           <lb ed="#P" n="15"/>presertim idolatriae et infidelitatis impos<lb ed="#P" break="no" n="16"/>sibile 
           est secundum naturam hoc est absque ipsius 
           <lb ed="#P" n="17"/>ope sanari reddens eos filios dei et regni 
-          <lb ed="#P" n="18"/>coelestis heredes: usus est hoc verbo compel<lb ed="#P" break="no" n="19"/>le
-          intrare: vt significaret mutationem hu<lb ed="#P" break="no" n="20"/>manas 
+          <lb ed="#P" n="18"/>coelestis heredes: usus est hoc verbo <quote source="http://scta.info/resource/lc14_23@11-12">compel<lb ed="#P" break="no" n="19"/>le
+          intrare</quote>: vt significaret mutationem hu<lb ed="#P" break="no" n="20"/>manas 
           vires superantem. Quasi dicamus 
           <lb ed="#P" n="21"/>idolatrae nolentes idolorum cultum ab<lb ed="#P" break="no" n="22"/>iicere 
           et caetera peccata verbo christi et ve<lb ed="#P" break="no" n="23"/>ritatis
@@ -350,8 +350,8 @@
           <lb ed="#P" n="16"/>proferunt aduersus euangelicam veritatem 
           <lb ed="#P" n="17"/>et apostolica exempla: preter calumnias <pc type="virgula">/</pc> men<lb ed="#P" break="no" n="18"/>dacia 
           et adulterata loca scripturarum? Errant 
-          <lb ed="#P" n="19"/>ergo isti miseri nescientes scripturas neque 
-          <lb ed="#P" n="20"/>virtutem dei.
+          <lb ed="#P" n="19"/>ergo isti miseri <quote source="http://scta.info/resource/mt22_29@7-11">nescientes scripturas neque 
+          <lb ed="#P" n="20"/>virtutem dei</quote>.
         </p>
       </div>
     </body>
